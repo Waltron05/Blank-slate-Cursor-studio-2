@@ -4,7 +4,7 @@ import PageHero from "@/components/site/PageHero";
 import Reveal from "@/components/site/Reveal";
 
 import { Clock, Mail, MapPin, Phone, Send } from "lucide-react";
-import hero from "@/assets/hero-contact.jpg";
+import hero from "@/assets/hero-contact-studio.jpg";
 import { toast } from "sonner";
 
 const reasons = [
@@ -241,8 +241,8 @@ const Contact = () => {
           <h3 className="text-xl md:text-2xl font-serif text-forest mb-5">Find Us</h3>
           <div className="relative w-full rounded-xl overflow-hidden border border-border/40" style={{ height: "400px" }}>
             <iframe
-              title="BioPlex location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.8869476944363!2d18.46429652346879!3d-33.80504397180842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1dcc51d0f4e0e0e1%3A0x8e4e8e8e8e8e8e8e!2sBloubergstrand%2C%20Cape%20Town%2C%207441!5e0!3m2!1sen!2sza!4v1234567890"
+              title="BioPlex location — Bloubergstrand, Cape Town"
+              src="https://www.google.com/maps?q=Bloubergstrand%2C%20Cape%20Town%2C%207441%2C%20South%20Africa&output=embed"
               className="absolute inset-0 h-full w-full"
               loading="lazy"
               allowFullScreen
