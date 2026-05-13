@@ -12,6 +12,10 @@ import BlogDetail from "./pages/BlogDetail.tsx";
 import Contact from "./pages/Contact.tsx";
 import Book from "./pages/Book.tsx";
 import NotFound from "./pages/NotFound.tsx";
+import OnlineCoaching from "./pages/OnlineCoaching.tsx";
+import Rehabilitation from "./pages/Rehabilitation.tsx";
+import Performance from "./pages/Performance.tsx";
+import SportsMassage from "./pages/SportsMassage.tsx";
 
 const queryClient = new QueryClient();
 
@@ -30,6 +34,10 @@ const App = () => (
           <Route path="/book" element={<Book />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogDetail />} />
+          <Route path="/online-coaching" element={<OnlineCoaching />} />
+          <Route path="/rehabilitation" element={<Rehabilitation />} />
+          <Route path="/performance" element={<Performance />} />
+          <Route path="/sports-massage" element={<SportsMassage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

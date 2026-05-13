@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Link } from "react-router-dom";
 import SiteLayout from "@/components/site/SiteLayout";
 import TestimonialsCarousel from "@/components/site/TestimonialsCarousel";
 import StatsBand from "@/components/site/StatsBand";
@@ -6,7 +6,6 @@ import PractitionerCard from "@/components/site/PractitionerCard";
 import ServiceAccordion from "@/components/site/ServiceAccordion";
 import AnimatedHeading from "@/components/site/AnimatedHeading";
 import FAQSection from "@/components/site/FAQSection";
-import ServiceDetailsModal from "@/components/site/ServiceDetailsModal";
 import Reveal from "@/components/site/Reveal";
 import { ArrowRight, Phone } from "lucide-react";
 import heroImage from "@/assets/hero-home.jpg";
@@ -20,22 +19,22 @@ const tiles = [
   {
     title: "Online Coaching",
     img: tileOnline,
-    desc: "Personal coaching delivered live via video — wherever you train.",
+    href: "/online-coaching",
   },
   {
     title: "Rehabilitation",
     img: tileRehab,
-    desc: "Structured exercise rehab guided by a registered biokineticist.",
+    href: "/rehabilitation",
   },
   {
     title: "Performance",
     img: tilePerformance,
-    desc: "Strength, conditioning and movement built around your sport.",
+    href: "/performance",
   },
   {
     title: "Sports Massage",
     img: tileMassage,
-    desc: "Targeted soft-tissue work that supports recovery and mobility.",
+    href: "/sports-massage",
   },
 ];
 
@@ -50,16 +49,8 @@ const services = [
 ];
 
 const Home = () => {
-  const [selectedService, setSelectedService] = useState<string | null>(null);
-
   return (
-    <>
-      <ServiceDetailsModal
-        service={selectedService || ""}
-        isOpen={!!selectedService}
-        onClose={() => setSelectedService(null)}
-      />
-      <SiteLayout>
+    <SiteLayout>
       {/* HERO */}
       <section className="relative w-full">
         <div className="relative h-screen min-h-[640px] w-full overflow-hidden">
@@ -176,41 +167,38 @@ const Home = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
           {tiles.map((t, i) => (
             <Reveal key={t.title} delay={i * 120} variant="up">
-              <button
-                onClick={() => setSelectedService(t.title)}
-                className="block w-full text-left h-full"
+              <Link
+                to={t.href}
+                className="block w-full h-full"
               >
-                <div className="relative aspect-[3/4] rounded-2xl overflow-hidden group cursor-pointer hover-lift shadow-soft">
+                <div className="relative aspect-[3/4] rounded-2xl overflow-hidden group cursor-pointer shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-lg">
                   <img
                     src={t.img}
                     alt={t.title}
                     loading="lazy"
                     className="absolute inset-0 h-full w-full object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out"
                   />
-                  {/* Premium readability overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-forest-deep/95 via-forest-deep/55 to-forest-deep/15" />
-                  <div className="absolute inset-0 bg-forest-deep/15 group-hover:bg-forest-deep/0 transition-colors duration-500" />
+                  {/* Dark overlay for title readability */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/10" />
+                  <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors duration-500" />
 
                   <div className="absolute top-5 left-5">
-                    <span className="text-[10px] uppercase tracking-[0.2em] text-cream/70 font-medium">
+                    <span className="text-[10px] uppercase tracking-[0.2em] text-white/70 font-medium">
                       0{i + 1}
                     </span>
                   </div>
 
-                  <div className="absolute bottom-0 left-0 right-0 p-6 text-cream">
-                    <h3 className="text-xl md:text-2xl font-serif mb-2 drop-shadow-sm">
+                  <div className="absolute bottom-0 left-0 right-0 p-6">
+                    <h3 className="text-xl md:text-2xl font-serif text-white mb-3 drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
                       {t.title}
                     </h3>
-                    <p className="text-[13px] text-cream/85 leading-relaxed mb-3 max-w-[90%]">
-                      {t.desc}
-                    </p>
-                    <div className="inline-flex items-center gap-2 text-[12px] uppercase tracking-[0.15em] text-cream/90 font-medium">
+                    <div className="inline-flex items-center gap-2 text-[12px] uppercase tracking-[0.15em] text-white/90 font-medium">
                       Learn more
                       <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
                     </div>
                   </div>
                 </div>
-              </button>
+              </Link>
             </Reveal>
           ))}
         </div>
@@ -315,7 +303,6 @@ const Home = () => {
       {/* FAQ */}
       <FAQSection />
     </SiteLayout>
-    </>
   );
 };
 
