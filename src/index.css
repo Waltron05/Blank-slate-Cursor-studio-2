@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..700;1,400&family=Manrope:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* BioPlex design system — premium private biokinetics studio. All colors in HSL. */
+
+@layer base {
+  :root {
+    /* Brand */
+    --background: 36 33% 94%;            /* cream #f5f0eb */
+    --foreground: 180 36% 17%;           /* dark forest green */
+
+    --card: 0 0% 100%;
+    --card-foreground: 180 36% 17%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 180 36% 17%;
+
+    --primary: 175 77% 26%;              /* teal 700 */
+    --primary-foreground: 166 76% 97%;
+
+    --secondary: 36 33% 94%;
+    --secondary-foreground: 176 61% 19%;
+
+    --muted: 36 25% 88%;
+    --muted-foreground: 176 20% 30%;
+
+    --accent: 173 80% 40%;               /* teal accent */
+    --accent-foreground: 178 76% 10%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 36 18% 82%;
+    --input: 36 18% 82%;
+    --ring: 175 77% 26%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens — teal palette */
+    --forest: 176 61% 19%;               /* dark teal #134e4a */
+    --forest-deep: 178 76% 10%;          /* deep teal #042f2e */
+    --forest-light: 175 77% 26%;         /* teal 700 #0f766e */
+    --cream: 36 33% 94%;
+    --cream-dark: 36 25% 88%;
+    --mint: 173 80% 40%;                 /* teal 500 #14b8a6 */
+    --mint-light: 166 85% 89%;           /* teal 100 #ccfbf1 */
+    --gold: 175 84% 32%;                 /* teal 600 #0d9488 */
+
+    --gradient-hero: linear-gradient(180deg, hsl(178 76% 10% / 0.15) 0%, hsl(178 76% 10% / 0.55) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(176 61% 19%) 0%, hsl(178 76% 10%) 100%);
+
+    --shadow-soft: 0 2px 16px -4px hsl(176 61% 19% / 0.10);
+    --shadow-card: 0 4px 24px -8px hsl(178 76% 10% / 0.12);
+
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-feature-settings: "ss01", "cv11";
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Manrope', system-ui, sans-serif;
+    @apply tracking-tight text-foreground;
+  }
+  h1 {
+    font-size: clamp(2.75rem, 5vw, 3.25rem);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+  h2 {
+    font-size: clamp(2rem, 3.5vw, 2.5rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  h3 {
+    font-size: clamp(1.375rem, 2vw, 1.625rem);
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+  }
+  h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  h5, h6 {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  p {
+    line-height: 1.65;
+  }
+  p + p {
+    margin-top: 0.75rem;
+  }
+  em, i, .italic {
+    font-style: italic;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  h1 .italic, h2 .italic, h3 .italic,
+  h1 em, h2 em, h3 em, h1 i, h2 i, h3 i {
+    font-family: 'Manrope', system-ui, sans-serif;
+    font-weight: 500;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto max-w-7xl px-5 md:px-8;
+  }
+  .pill {
+    @apply inline-flex items-center rounded-full border border-border bg-background px-3.5 py-1.5 text-[11px] font-medium uppercase tracking-[0.12em];
+  }
+  .btn-pill {
+    @apply inline-flex items-center justify-center gap-2 rounded-full text-sm font-semibold transition-all duration-300;
+    padding: 10px 20px;
+    letter-spacing: 0.02em;
+  }
+
+  .story-link {
+    @apply relative inline-block after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-0.5 after:bottom-0 after:left-0 after:bg-current after:origin-bottom-right after:transition-transform after:duration-300 hover:after:scale-x-100 hover:after:origin-bottom-left;
+  }
+
+  .hover-lift {
+    @apply transition-all duration-500 hover:-translate-y-0.5 hover:shadow-soft;
+  }
+
+  .shimmer-text {
+    background: linear-gradient(
+      90deg,
+      hsl(var(--forest)) 0%,
+      hsl(var(--mint)) 50%,
+      hsl(var(--forest)) 100%
+    );
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    @apply animate-shimmer;
+  }
+}
+
+@layer utilities {
+  @media (prefers-reduced-motion: reduce) {
+    .animate-drift-slow,
+    .animate-drift-medium,
+    .animate-drift-fast,
+    .animate-float,
+    .animate-shimmer,
+    .animate-marquee,
+    .animate-wave-slow,
+    .animate-wave-medium,
+    .animate-wave-fast {
+      animation: none !important;
+    }
+  }
+}
