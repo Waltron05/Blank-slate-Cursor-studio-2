@@ -11,38 +11,42 @@ import Reveal from "@/components/site/Reveal";
 import { ArrowRight, Phone } from "lucide-react";
 import heroImage from "@/assets/hero-home.jpg";
 import catMens from "@/assets/cat-mens.jpg";
-import catRunning from "@/assets/cat-running.jpg";
-import catWomens from "@/assets/cat-womens.jpg";
-import catAcl from "@/assets/cat-acl.jpg";
+import tileOnline from "@/assets/tile-online-coaching.jpg";
+import tileRehab from "@/assets/tile-rehabilitation.jpg";
+import tilePerformance from "@/assets/tile-performance.jpg";
+import tileMassage from "@/assets/tile-sports-massage.jpg";
 
 const tiles = [
   {
     title: "Online Coaching",
-    img: "https://images.pexels.com/photos/1092335/pexels-photo-1092335.jpeg?auto=compress&cs=tinysrgb&w=800",
-    desc: "Personal training and coaching from home"
+    img: tileOnline,
+    desc: "Personal coaching delivered live via video — wherever you train.",
   },
   {
     title: "Rehabilitation",
-    img: "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=800",
-    desc: "Evidence-based recovery programs"
+    img: tileRehab,
+    desc: "Structured exercise rehab guided by a registered biokineticist.",
   },
   {
     title: "Performance",
-    img: "https://images.pexels.com/photos/3944311/pexels-photo-3944311.jpeg?auto=compress&cs=tinysrgb&w=800",
-    desc: "Athletic strength and conditioning"
+    img: tilePerformance,
+    desc: "Strength, conditioning and movement built around your sport.",
   },
   {
     title: "Sports Massage",
-    img: "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=800",
-    desc: "Professional recovery therapy"
+    img: tileMassage,
+    desc: "Targeted soft-tissue work that supports recovery and mobility.",
   },
 ];
 
 const services = [
-  { title: "Biokinetic Assessment", description: "Comprehensive movement, posture and functional capacity assessment by a registered biokineticist.", cta: "Learn more", href: "/services/initial-assessment" },
-  { title: "Chronic Disease Rehabilitation", description: "Evidence-based exercise prescription for diabetes, hypertension, cardiac and metabolic conditions.", cta: "Learn more", href: "/services/injury-rehabilitation" },
-  { title: "Orthopaedic & Post-Surgical Rehab", description: "Structured rehabilitation following injury or surgery — guiding you safely back to full function.", cta: "Learn more", href: "/services/injury-rehabilitation" },
-  { title: "Performance Conditioning", description: "Sport-specific strength, conditioning and movement programmes for active people of every level.", cta: "Learn more", href: "/services/personal-training" },
+  { title: "Initial Assessment", description: "A complete evaluation of movement, posture, strength and mobility — the foundation of every BioPlex programme.", cta: "Learn more", href: "/services/initial-assessment" },
+  { title: "Injury Rehabilitation", description: "Exercise-based recovery for back, knee, shoulder and ankle injuries — bridging medical care and full return to activity.", cta: "Learn more", href: "/services/injury-rehabilitation" },
+  { title: "Personal Training & Clinical Fitness", description: "One-on-one training combining strength, mobility and conditioning with a clinical biokinetics approach.", cta: "Learn more", href: "/services/personal-training" },
+  { title: "Injury Prevention & Mobility", description: "Targeted programmes that improve flexibility, correct imbalances and reduce risk of injury.", cta: "Learn more", href: "/services/injury-prevention" },
+  { title: "Online Coaching", description: "Personalised online programmes with ongoing guidance, video check-ins and progress tracking.", cta: "Learn more", href: "/services/online-coaching" },
+  { title: "Posture & Movement Correction", description: "Focused sessions to improve alignment, restore movement quality and reduce daily discomfort.", cta: "Learn more", href: "/services/posture-movement" },
+  { title: "Sports Massage Therapy", description: "Hands-on treatment to release tension, support recovery and keep you moving freely between sessions.", cta: "Learn more", href: "/services/sports-massage" },
 ];
 
 const Home = () => {
@@ -169,19 +173,41 @@ const Home = () => {
           </Reveal>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
           {tiles.map((t, i) => (
             <Reveal key={t.title} delay={i * 120} variant="up">
               <button
                 onClick={() => setSelectedService(t.title)}
-                className="block w-full text-left"
+                className="block w-full text-left h-full"
               >
-                <div className="relative aspect-[3/4] rounded-xl overflow-hidden group cursor-pointer hover-lift">
-                  <img src={t.img} alt={t.title} loading="lazy" className="absolute inset-0 h-full w-full object-cover group-hover:scale-105 transition-transform duration-700" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-forest-deep/75 via-forest-deep/15 to-transparent" />
-                  <div className="absolute bottom-5 left-5 right-5 text-cream">
-                    <h3 className="text-lg md:text-xl font-serif">{t.title}</h3>
-                    <ArrowRight className="h-3.5 w-3.5 mt-2 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
+                <div className="relative aspect-[3/4] rounded-2xl overflow-hidden group cursor-pointer hover-lift shadow-soft">
+                  <img
+                    src={t.img}
+                    alt={t.title}
+                    loading="lazy"
+                    className="absolute inset-0 h-full w-full object-cover group-hover:scale-110 transition-transform duration-[1200ms] ease-out"
+                  />
+                  {/* Premium readability overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-forest-deep/95 via-forest-deep/55 to-forest-deep/15" />
+                  <div className="absolute inset-0 bg-forest-deep/15 group-hover:bg-forest-deep/0 transition-colors duration-500" />
+
+                  <div className="absolute top-5 left-5">
+                    <span className="text-[10px] uppercase tracking-[0.2em] text-cream/70 font-medium">
+                      0{i + 1}
+                    </span>
+                  </div>
+
+                  <div className="absolute bottom-0 left-0 right-0 p-6 text-cream">
+                    <h3 className="text-xl md:text-2xl font-serif mb-2 drop-shadow-sm">
+                      {t.title}
+                    </h3>
+                    <p className="text-[13px] text-cream/85 leading-relaxed mb-3 max-w-[90%]">
+                      {t.desc}
+                    </p>
+                    <div className="inline-flex items-center gap-2 text-[12px] uppercase tracking-[0.15em] text-cream/90 font-medium">
+                      Learn more
+                      <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
+                    </div>
                   </div>
                 </div>
               </button>

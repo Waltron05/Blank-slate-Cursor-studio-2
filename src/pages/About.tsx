@@ -1,23 +1,20 @@
 import SiteLayout from "@/components/site/SiteLayout";
-import VideoHero from "@/components/site/VideoHero";
+import PageHero from "@/components/site/PageHero";
 
 import StatsBand from "@/components/site/StatsBand";
 import PractitionerCard from "@/components/site/PractitionerCard";
 import Reveal from "@/components/site/Reveal";
 import { Play } from "lucide-react";
 import { Link } from "react-router-dom";
-import heroVideo from "@/assets/hero-about.mp4.asset.json";
-import heroPoster from "@/assets/hero-about.jpg";
-// Premium home studio hero image from Pexels
+import heroPoster from "@/assets/hero-about-studio.jpg";
 import treatment from "@/assets/cat-womens.jpg";
 import runners from "@/assets/cat-running.jpg";
 
 const About = () => {
   return (
     <SiteLayout>
-      <VideoHero
-        videoSrc={heroVideo.url}
-        posterSrc={heroPoster}
+      <PageHero
+        image={heroPoster}
         height="tall"
         eyebrow="About BioPlex"
         title={<>A <span className="italic">quieter</span> kind of studio.</>}

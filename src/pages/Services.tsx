@@ -1,27 +1,21 @@
 import SiteLayout from "@/components/site/SiteLayout";
-import VideoHero from "@/components/site/VideoHero";
+import PageHero from "@/components/site/PageHero";
 import Reveal from "@/components/site/Reveal";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
-import heroVideo from "@/assets/hero-services.mp4.asset.json";
-import heroPoster from "@/assets/hero-services.jpg";
+import heroPoster from "@/assets/hero-services-coach.jpg";
 
 import { services } from "@/data/services";
 
 const Services = () => {
   return (
     <SiteLayout>
-      <VideoHero
-        videoSrc={heroVideo.url}
-        posterSrc={heroPoster}
+      <PageHero
+        image={heroPoster}
         height="short"
         eyebrow="Services"
         title={<>When it comes to movement,<br /><span className="italic">it's all connected</span></>}
         description="From elite athletes to weekend movers — our integrated biokinetic services are designed around how you move."
-        ctaLabel="Book Now"
-        ctaHref="/book"
-        secondaryLabel="Get in Touch"
-        secondaryHref="tel:+27813505949"
       />
 
       <section className="container-x py-20 md:py-28">
