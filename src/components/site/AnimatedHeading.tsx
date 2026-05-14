@@ -44,11 +44,11 @@ const AnimatedHeading = ({
   const words = text.split(" ");
 
   return (
-    <Tag ref={ref} className={cn("font-serif", className)}>
+    <Tag ref={ref} className={cn("font-serif overflow-visible", className)}>
       {words.map((w, i) => (
         <span
           key={`${w}-${i}`}
-          className="inline-block align-bottom"
+          className="inline-block align-bottom overflow-visible"
           style={{ overflow: "visible" }}
         >
           <span

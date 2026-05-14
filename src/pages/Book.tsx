@@ -3,13 +3,12 @@ import PageHero from "@/components/site/PageHero";
 import BookingWidget from "@/components/site/BookingWidget";
 import Reveal from "@/components/site/Reveal";
 import { Clock, MapPin, Phone } from "lucide-react";
-import hero from "@/assets/hero-contact.jpg";
 
 const Book = () => {
   return (
     <SiteLayout>
       <PageHero
-        image={hero}
+        image="https://images.pexels.com/photos/25596776/pexels-photo-25596776.jpeg?auto=compress&cs=tinysrgb&w=1200"
         eyebrow="Online booking"
         title={
           <>

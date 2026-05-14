@@ -20,7 +20,7 @@ const PageHero = ({ image, eyebrow, title, description, align = "center", height
           style={{ animationDuration: "22s" }}
         />
         <div className="absolute inset-0 bg-gradient-hero" />
-        <div className="absolute inset-0 bg-forest-deep/30" />
+        <div className="absolute inset-0 bg-forest-deep/20" />
 
         {/* drifting glows */}
         <div className="absolute -top-32 -right-32 h-[36rem] w-[36rem] rounded-full bg-mint/15 blur-3xl animate-drift-slow" />
@@ -30,21 +30,21 @@ const PageHero = ({ image, eyebrow, title, description, align = "center", height
           <div className={`max-w-3xl ${align === "center" ? "mx-auto text-center" : ""}`}>
             {eyebrow && (
               <span
-                className="pill bg-cream/10 border-cream/20 text-cream/90 mb-5 animate-fade-up"
+                className="pill bg-cream/10 border-cream/20 text-cream/90 mb-4 animate-fade-up"
                 style={{ animationDelay: "0.1s" }}
               >
                 {eyebrow}
               </span>
             )}
             <h1
-              className="text-cream text-5xl md:text-7xl lg:text-8xl font-serif leading-[1.05] animate-fade-up"
+              className="text-cream text-4xl md:text-6xl lg:text-7xl font-serif leading-[1.05] animate-fade-up"
               style={{ animationDelay: "0.25s" }}
             >
               {title}
             </h1>
             {description && (
               <p
-                className="mt-6 text-cream/85 text-base md:text-lg max-w-xl mx-auto leading-relaxed animate-fade-up"
+                className="mt-4 text-cream/80 text-sm md:text-base max-w-lg mx-auto leading-relaxed animate-fade-up"
                 style={{ animationDelay: "0.55s" }}
               >
                 {description}

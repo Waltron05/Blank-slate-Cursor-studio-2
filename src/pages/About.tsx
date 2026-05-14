@@ -35,40 +35,40 @@ const About = () => {
       </div>
 
       {/* Mission */}
-      <section className="container-x py-20 md:py-24">
+      <section className="container-x py-18 md:py-22">
         <Reveal>
-          <div className="bg-forest text-cream rounded-2xl p-8 md:p-14 grid md:grid-cols-2 gap-10 items-center">
-            <img src="https://images.pexels.com/photos/4506166/pexels-photo-4506166.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Biokineticist assisting client with rehabilitation" loading="lazy" className="rounded-xl aspect-[4/5] object-cover w-full" />
-            <div>
-              <h2 className="text-2xl md:text-[2.5rem] font-serif leading-[1.2] mb-6">
-                At BioPlex, <span className="italic">we believe intelligent movement is one of the most powerful tools</span> for long-term health, rehabilitation and performance.
+          <div className="bg-forest text-cream rounded-2xl p-8 md:p-14 grid md:grid-cols-2 gap-10 items-stretch">
+            <img src="https://images.pexels.com/photos/4506166/pexels-photo-4506166.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Biokineticist assisting client with rehabilitation" loading="lazy" className="rounded-xl w-full h-full object-cover" />
+            <div className="flex flex-col justify-center">
+              <h2 className="text-2xl md:text-[2.5rem] font-serif leading-[1.2] mb-6 text-cream">
+                At BioPlex, <span className="italic text-cream/95">we believe intelligent movement is one of the most powerful tools</span> for long-term health, rehabilitation and performance.
               </h2>
-              <p className="text-cream/65 mb-5 leading-relaxed text-[15px]">
+              <p className="text-cream/80 mb-4 leading-relaxed text-[15px]">
                 Led by a registered Biokineticist with a background in Human Movement Science
                 and Orthopaedic Rehabilitation, BioPlex combines evidence-based rehabilitation, movement
                 analysis and personalised exercise therapy to help clients move better, recover stronger and
                 perform with confidence.
               </p>
-              <p className="text-cream/65 mb-5 leading-relaxed text-[15px]">
+              <p className="text-cream/80 mb-4 leading-relaxed text-[15px]">
                 Biokinetics uses exercise as medicine — targeting the root causes of pain and dysfunction
                 rather than just managing symptoms. Whether you're dealing with chronic lower back pain,
                 recovering from knee or shoulder surgery, or struggling with postural decline from years of
                 desk work, a structured exercise programme can restore the strength, mobility and control
                 your body needs to function without compensation.
               </p>
-              <p className="text-cream/65 mb-5 leading-relaxed text-[15px]">
+              <p className="text-cream/80 mb-4 leading-relaxed text-[15px]">
                 For athletes and active individuals, biokinetics bridges the gap between injury and full
                 return to sport. We rebuild the physical qualities that matter most — power, endurance,
                 movement efficiency and tissue resilience — so you return not just recovered, but better
                 prepared than before.
               </p>
-              <p className="text-cream/65 mb-8 leading-relaxed text-[15px]">
+              <p className="text-cream/80 mb-6 leading-relaxed text-[15px]">
                 Beyond rehabilitation, biokinetics plays a vital role in injury prevention, posture correction,
                 biomechanical efficiency and long-term wellness. By identifying movement limitations and
                 muscular imbalances before they become injuries, we help you build a body that moves well,
                 ages well, and performs at its best for the long haul.
               </p>
-              <Link to="/book" className="btn-pill bg-cream text-forest hover:bg-cream-dark text-[13px]">Make a booking</Link>
+              <Link to="/book" className="btn-pill bg-cream text-forest hover:bg-cream-dark text-[13px] self-start">Make a booking</Link>
             </div>
           </div>
         </Reveal>
@@ -76,8 +76,8 @@ const About = () => {
 
 
       {/* BioPlex Experience video */}
-      <section className="container-x py-20 md:py-24">
-        <h2 className="text-center text-3xl md:text-[2.75rem] font-serif mb-10 leading-[1.15]">
+      <section className="container-x py-18 md:py-22">
+        <h2 className="text-center text-3xl md:text-[2.75rem] font-serif mb-8 leading-[1.15]">
           The <span className="italic">BioPlex Experience</span> Overview
         </h2>
         <div className="relative rounded-2xl overflow-hidden aspect-video bg-forest">
@@ -96,8 +96,8 @@ const About = () => {
       </section>
 
       {/* Origin */}
-      <section className="container-x py-14 md:py-16 grid md:grid-cols-2 gap-12 items-center">
-        <div className="space-y-5 text-muted-foreground leading-relaxed text-[15px]">
+      <section className="container-x py-12 md:py-14 grid md:grid-cols-2 gap-12 items-center">
+        <div className="space-y-4 text-muted-foreground leading-relaxed text-[15px]">
           <p>
             Every BioPlex journey begins with a detailed biomechanical and movement assessment to better
             understand how your body moves, compensates and performs.
@@ -124,16 +124,16 @@ const About = () => {
             you run with more efficiency and less risk.
           </p>
         </div>
-        <img src="https://images.pexels.com/photos/8460228/pexels-photo-8460228.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Running gait analysis and biomechanics assessment" loading="lazy" className="rounded-xl aspect-[4/3] object-cover w-full" />
+        <img src="https://images.pexels.com/photos/5646004/pexels-photo-5646004.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Running gait analysis and biomechanics assessment" loading="lazy" className="rounded-xl aspect-[4/3] object-cover w-full" />
       </section>
 
       {/* Stats */}
-      <section className="container-x py-14 md:py-16">
+      <section className="container-x py-12 md:py-14">
         <StatsBand />
       </section>
 
       {/* Tagline */}
-      <section className="container-x py-14 md:py-16">
+      <section className="container-x py-12 md:py-14">
         <h2 className="text-4xl md:text-6xl font-serif text-foreground/10 leading-tight">
           Intelligent movement.
           <br />

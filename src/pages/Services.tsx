@@ -14,8 +14,8 @@ const Services = () => {
         image={heroPoster}
         height="short"
         eyebrow="Services"
-        title={<>When it comes to movement,<br /><span className="italic">it's all connected</span></>}
-        description="From elite athletes to weekend movers — our integrated biokinetic services are designed around how you move."
+        title={<>Our <span className="italic">specialist</span> services</>}
+        description="From elite athletes to weekend movers — integrated biokinetic care designed around how you move."
       />
 
       <section className="container-x py-20 md:py-28">

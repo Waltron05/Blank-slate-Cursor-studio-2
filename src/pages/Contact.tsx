@@ -82,7 +82,6 @@ const Contact = () => {
             Let's start your <span className="italic">movement</span> journey
           </>
         }
-        description="Book an assessment, ask a question or send our biokineticist a message — we respond personally."
         height="short"
       />
 

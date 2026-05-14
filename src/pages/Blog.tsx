@@ -32,7 +32,6 @@ const Blog = () => {
             The <span className="italic">Biokinetics</span> Blog
           </>
         }
-        description="Evidence-based articles on movement, rehabilitation and exercise as medicine — written by registered biokineticists."
         height="short"
       />
 
