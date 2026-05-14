@@ -7,8 +7,8 @@ const sessions = [
   { id: "assessment", label: "Biokinetic Assessment", duration: "60 min" },
   { id: "rehab", label: "Rehabilitation Session", duration: "45 min" },
   { id: "personal", label: "Personal Training", duration: "60 min" },
-  { id: "online", label: "Online Coaching", duration: "30 min" },
-  { id: "performance", label: "Performance Conditioning", duration: "60 min" },
+  { id: "online", label: "Online Coaching", duration: "60 min" },
+  { id: "massage", label: "Sports Massage Therapy", duration: "60 min" },
 ];
 
 const weekdaySlots = [
@@ -50,6 +50,7 @@ const BookingWidget = ({ variant = "light" }: Props) => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
+  const [submitting, setSubmitting] = useState(false);
 
   const days = useMemo(() => {
     const first = new Date(viewMonth);
@@ -74,20 +75,56 @@ const BookingWidget = ({ variant = "light" }: Props) => {
 
   const isDark = variant === "dark";
 
-  const onConfirm = (e: React.FormEvent) => {
+  const onConfirm = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!selectedDate || !selectedTime) {
       toast.error("Please choose a date and time first.");
       return;
     }
-    toast.success("Booking request received", {
-      description: `${sessions.find((s) => s.id === session)?.label} • ${selectedDate.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })} at ${selectedTime}. Our biokineticist will confirm shortly.`,
-    });
-    setSelectedDate(null);
-    setSelectedTime(null);
-    setName("");
-    setEmail("");
-    setPhone("");
+
+    const sessionLabel = sessions.find((s) => s.id === session)?.label || session;
+    const dateStr = selectedDate.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+
+    setSubmitting(true);
+
+    try {
+      const res = await fetch(`${import.meta.env.VITE_SUPABASE_URL}/functions/v1/send-email`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${import.meta.env.VITE_SUPABASE_ANON_KEY}`,
+        },
+        body: JSON.stringify({
+          type: "booking",
+          to: "UrbanCulture298@gmail.com",
+          data: {
+            name,
+            email,
+            phone,
+            session: sessionLabel,
+            date: dateStr,
+            time: selectedTime,
+          },
+        }),
+      });
+
+      if (!res.ok) throw new Error("Failed to send booking");
+
+      toast.success("Booking request received", {
+        description: `${sessionLabel} on ${dateStr} at ${selectedTime}. Our biokineticist will confirm shortly.`,
+      });
+      setSelectedDate(null);
+      setSelectedTime(null);
+      setName("");
+      setEmail("");
+      setPhone("");
+    } catch {
+      toast.error("Something went wrong", {
+        description: "Your booking could not be sent. Please try again or contact us directly.",
+      });
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -296,12 +333,14 @@ const BookingWidget = ({ variant = "light" }: Props) => {
         </div>
         <button
           type="submit"
+          disabled={submitting}
           className={cn(
             "btn-pill text-[13px] font-semibold",
-            isDark ? "bg-cream text-forest hover:bg-cream-dark" : "bg-forest text-cream hover:bg-forest-deep"
+            isDark ? "bg-cream text-forest hover:bg-cream-dark" : "bg-forest text-cream hover:bg-forest-deep",
+            submitting && "opacity-60 cursor-not-allowed"
           )}
         >
-          <Check className="h-3.5 w-3.5" /> Confirm booking
+          <Check className="h-3.5 w-3.5" /> {submitting ? "Sending..." : "Confirm booking"}
         </button>
         <p className={cn("text-xs mt-3", isDark ? "text-cream/40" : "text-muted-foreground/70")}>
           Sessions take place at our Bloubergstrand studio. Our biokineticist will email you to confirm.

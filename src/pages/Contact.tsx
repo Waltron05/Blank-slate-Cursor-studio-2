@@ -31,13 +31,45 @@ const Contact = () => {
     reason: reasons[0],
     message: "",
   });
+  const [submitting, setSubmitting] = useState(false);
 
-  const onSubmit = (e: React.FormEvent) => {
+  const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    toast.success("Thanks — your enquiry has been received.", {
-      description: "Our biokineticist will be in touch within one working day.",
-    });
-    setForm({ name: "", email: "", phone: "", reason: reasons[0], message: "" });
+    setSubmitting(true);
+
+    try {
+      const res = await fetch(`${import.meta.env.VITE_SUPABASE_URL}/functions/v1/send-email`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${import.meta.env.VITE_SUPABASE_ANON_KEY}`,
+        },
+        body: JSON.stringify({
+          type: "contact",
+          to: "UrbanCulture298@gmail.com",
+          data: {
+            name: form.name,
+            email: form.email,
+            phone: form.phone,
+            reason: form.reason,
+            message: form.message,
+          },
+        }),
+      });
+
+      if (!res.ok) throw new Error("Failed to send enquiry");
+
+      toast.success("Thanks — your enquiry has been received.", {
+        description: "Our biokineticist will be in touch within one working day.",
+      });
+      setForm({ name: "", email: "", phone: "", reason: reasons[0], message: "" });
+    } catch {
+      toast.error("Something went wrong", {
+        description: "Your message could not be sent. Please try again or contact us directly.",
+      });
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -69,9 +101,9 @@ const Contact = () => {
             {
               icon: Mail,
               label: "Email us",
-              value: "hello@bioplex.com",
+              value: "UrbanCulture298@gmail.com",
               sub: "Replies within 1 working day",
-              href: "mailto:hello@bioplex.com",
+              href: "mailto:UrbanCulture298@gmail.com",
             },
             {
               icon: MapPin,
@@ -182,9 +214,10 @@ const Contact = () => {
 
               <button
                 type="submit"
-                className="btn-pill bg-forest text-cream hover:bg-forest-deep text-[13px] mt-6"
+                disabled={submitting}
+                className="btn-pill bg-forest text-cream hover:bg-forest-deep text-[13px] mt-6 disabled:opacity-60 disabled:cursor-not-allowed"
               >
-                <Send className="h-3.5 w-3.5" /> Send enquiry
+                <Send className="h-3.5 w-3.5" /> {submitting ? "Sending..." : "Send enquiry"}
               </button>
               <p className="text-xs text-muted-foreground/70 mt-3">
                 By submitting this form you agree to our privacy policy. We never share your details.
