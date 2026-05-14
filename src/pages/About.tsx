@@ -4,11 +4,8 @@ import PageHero from "@/components/site/PageHero";
 import StatsBand from "@/components/site/StatsBand";
 import PractitionerCard from "@/components/site/PractitionerCard";
 import Reveal from "@/components/site/Reveal";
-import { Play } from "lucide-react";
 import { Link } from "react-router-dom";
 import heroPoster from "@/assets/hero-about-studio.jpg";
-import treatment from "@/assets/cat-womens.jpg";
-import runners from "@/assets/cat-running.jpg";
 
 const About = () => {
   return (
@@ -41,7 +38,7 @@ const About = () => {
       <section className="container-x py-24 md:py-32">
         <Reveal>
           <div className="bg-forest text-cream rounded-2xl p-8 md:p-14 grid md:grid-cols-2 gap-10 items-center">
-            <img src={treatment} alt="Biokineticist with client" loading="lazy" className="rounded-xl aspect-[4/5] object-cover w-full" />
+            <img src="https://images.pexels.com/photos/4506166/pexels-photo-4506166.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Biokineticist assisting client with rehabilitation" loading="lazy" className="rounded-xl aspect-[4/5] object-cover w-full" />
             <div>
               <h2 className="text-2xl md:text-[2.5rem] font-serif leading-[1.2] mb-6">
                 At BioPlex, <span className="italic">we believe intelligent movement is one of the most powerful tools</span> for long-term health, rehabilitation and performance.
@@ -52,10 +49,24 @@ const About = () => {
                 analysis and personalised exercise therapy to help clients move better, recover stronger and
                 perform with confidence.
               </p>
+              <p className="text-cream/65 mb-5 leading-relaxed text-[15px]">
+                Biokinetics uses exercise as medicine — targeting the root causes of pain and dysfunction
+                rather than just managing symptoms. Whether you're dealing with chronic lower back pain,
+                recovering from knee or shoulder surgery, or struggling with postural decline from years of
+                desk work, a structured exercise programme can restore the strength, mobility and control
+                your body needs to function without compensation.
+              </p>
+              <p className="text-cream/65 mb-5 leading-relaxed text-[15px]">
+                For athletes and active individuals, biokinetics bridges the gap between injury and full
+                return to sport. We rebuild the physical qualities that matter most — power, endurance,
+                movement efficiency and tissue resilience — so you return not just recovered, but better
+                prepared than before.
+              </p>
               <p className="text-cream/65 mb-8 leading-relaxed text-[15px]">
-                With experience across rehabilitation, posture restoration, chronic disease management and
-                performance-focused conditioning, every program is designed around the individual — not a
-                one-size-fits-all approach.
+                Beyond rehabilitation, biokinetics plays a vital role in injury prevention, posture correction,
+                biomechanical efficiency and long-term wellness. By identifying movement limitations and
+                muscular imbalances before they become injuries, we help you build a body that moves well,
+                ages well, and performs at its best for the long haul.
               </p>
               <Link to="/book" className="btn-pill bg-cream text-forest hover:bg-cream-dark text-[13px]">Make a booking</Link>
             </div>
@@ -69,13 +80,18 @@ const About = () => {
         <h2 className="text-center text-3xl md:text-[2.75rem] font-serif mb-12 leading-[1.15]">
           The <span className="italic">BioPlex Experience</span> Overview
         </h2>
-        <div className="relative rounded-2xl overflow-hidden aspect-video bg-forest group cursor-pointer">
-          <img src={runners} alt="BioPlex experience" loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-75 group-hover:opacity-85 transition-opacity duration-500" />
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="h-16 w-16 rounded-full bg-cream/90 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
-              <Play className="h-6 w-6 text-forest fill-forest ml-0.5" />
-            </div>
-          </div>
+        <div className="relative rounded-2xl overflow-hidden aspect-video bg-forest">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="absolute inset-0 h-full w-full object-cover"
+            poster="https://images.pexels.com/photos/14440147/pexels-photo-14440147.jpeg?auto=compress&cs=tinysrgb&w=800"
+          >
+            <source src="https://videos.pexels.com/video-files/34292928/14527940_1440_2560_24fps.mp4" type="video/mp4" />
+          </video>
+          <div className="absolute inset-0 bg-forest-deep/20" />
         </div>
       </section>
 
@@ -88,14 +104,27 @@ const About = () => {
           </p>
           <p>
             From injury rehabilitation and pain management to posture correction, mobility development and
-            long-term physical performance, each program is carefully tailored to your body, lifestyle and goals.
+            long-term physical performance, each programme is carefully tailored to your body, lifestyle and goals.
           </p>
           <p>
             Walter works closely with evidence-based rehabilitation principles to create structured, progressive
-            exercise programs that support recovery, improve movement efficiency and build long-term resilience.
+            exercise programmes that support recovery, improve movement efficiency and build long-term resilience.
+          </p>
+          <p>
+            With a long-standing personal background in athletics and track, Walter brings a runner's
+            understanding to every gait analysis and biomechanics assessment. His interest in 5km and 10km
+            performance, combined with clinical training in running biomechanics, means he can identify the
+            subtle movement patterns that contribute to inefficiency, overload and recurring injury — and
+            build targeted interventions that improve both performance and durability.
+          </p>
+          <p>
+            Whether you're a competitive runner looking to shave minutes off your time, a recreational jogger
+            dealing with recurring niggles, or someone returning to running after injury, Walter's approach
+            combines running gait analysis, posture and technique assessment, and progressive loading to help
+            you run with more efficiency and less risk.
           </p>
         </div>
-        <img src={runners} alt="People moving outdoors" loading="lazy" className="rounded-xl aspect-[4/3] object-cover w-full" />
+        <img src="https://images.pexels.com/photos/34794734/pexels-photo-34794734.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Running gait analysis and biomechanics assessment" loading="lazy" className="rounded-xl aspect-[4/3] object-cover w-full" />
       </section>
 
       {/* Stats */}

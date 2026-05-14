@@ -9,7 +9,6 @@ import FAQSection from "@/components/site/FAQSection";
 import Reveal from "@/components/site/Reveal";
 import { ArrowRight, Phone } from "lucide-react";
 import heroImage from "@/assets/hero-home.jpg";
-import catMens from "@/assets/cat-mens.jpg";
 import tileOnline from "@/assets/tile-online-coaching.jpg";
 import tileRehab from "@/assets/tile-rehabilitation.jpg";
 import tilePerformance from "@/assets/tile-performance.jpg";
@@ -182,12 +181,6 @@ const Home = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/10" />
                   <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors duration-500" />
 
-                  <div className="absolute top-5 left-5">
-                    <span className="text-[10px] uppercase tracking-[0.2em] text-white/70 font-medium">
-                      0{i + 1}
-                    </span>
-                  </div>
-
                   <div className="absolute bottom-0 left-0 right-0 p-6">
                     <h3 className="text-xl md:text-2xl font-serif text-white mb-3 drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
                       {t.title}
@@ -241,11 +234,11 @@ const Home = () => {
       {/* STUDIO */}
       <section className="container-x py-24 md:py-32">
         <h2 className="text-center text-3xl md:text-[2.75rem] font-serif mb-14 leading-[1.15]">
-          One Practitioner. <span className="italic">One Studio.</span>
+          One Biokineticist. <span className="italic">One Purpose.</span>
         </h2>
 
         <div className="bg-forest text-cream rounded-2xl overflow-hidden grid md:grid-cols-2">
-          <img src={catMens} alt="BioPlex Bloubergstrand private studio" loading="lazy" className="h-full w-full object-cover min-h-[280px]" />
+          <img src="https://images.pexels.com/photos/14440147/pexels-photo-14440147.jpeg?auto=compress&cs=tinysrgb&w=800" alt="BioPlex Bloubergstrand private studio" loading="lazy" className="h-full w-full object-cover min-h-[280px]" />
           <div className="p-8 md:p-12 flex flex-col justify-center">
             <p className="text-[11px] uppercase tracking-[0.15em] text-cream/50 mb-3">Our Studio</p>
             <h3 className="text-2xl md:text-3xl font-serif mb-4">Bloubergstrand</h3>
