@@ -25,7 +25,7 @@ const About = () => {
             Browse services
           </Link>
           <Link to="/about" className="flex-1 px-5 py-2.5 text-[13px] rounded-full hover:bg-cream-dark transition-colors text-center md:text-left">
-            Meet Walter Garner
+            Meet the biokineticist
           </Link>
           <Link to="/contact" className="flex-1 px-5 py-2.5 text-[13px] rounded-full hover:bg-cream-dark transition-colors text-center md:text-left">
             Contact the studio
@@ -35,7 +35,7 @@ const About = () => {
       </div>
 
       {/* Mission */}
-      <section className="container-x py-24 md:py-32">
+      <section className="container-x py-20 md:py-24">
         <Reveal>
           <div className="bg-forest text-cream rounded-2xl p-8 md:p-14 grid md:grid-cols-2 gap-10 items-center">
             <img src="https://images.pexels.com/photos/4506166/pexels-photo-4506166.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Biokineticist assisting client with rehabilitation" loading="lazy" className="rounded-xl aspect-[4/5] object-cover w-full" />
@@ -44,7 +44,7 @@ const About = () => {
                 At BioPlex, <span className="italic">we believe intelligent movement is one of the most powerful tools</span> for long-term health, rehabilitation and performance.
               </h2>
               <p className="text-cream/65 mb-5 leading-relaxed text-[15px]">
-                Led by Walter Garner, a registered Biokineticist with a background in Human Movement Science
+                Led by a registered Biokineticist with a background in Human Movement Science
                 and Orthopaedic Rehabilitation, BioPlex combines evidence-based rehabilitation, movement
                 analysis and personalised exercise therapy to help clients move better, recover stronger and
                 perform with confidence.
@@ -76,8 +76,8 @@ const About = () => {
 
 
       {/* BioPlex Experience video */}
-      <section className="container-x py-24 md:py-32">
-        <h2 className="text-center text-3xl md:text-[2.75rem] font-serif mb-12 leading-[1.15]">
+      <section className="container-x py-20 md:py-24">
+        <h2 className="text-center text-3xl md:text-[2.75rem] font-serif mb-10 leading-[1.15]">
           The <span className="italic">BioPlex Experience</span> Overview
         </h2>
         <div className="relative rounded-2xl overflow-hidden aspect-video bg-forest">
@@ -96,7 +96,7 @@ const About = () => {
       </section>
 
       {/* Origin */}
-      <section className="container-x py-16 md:py-20 grid md:grid-cols-2 gap-12 items-center">
+      <section className="container-x py-14 md:py-16 grid md:grid-cols-2 gap-12 items-center">
         <div className="space-y-5 text-muted-foreground leading-relaxed text-[15px]">
           <p>
             Every BioPlex journey begins with a detailed biomechanical and movement assessment to better
@@ -107,33 +107,33 @@ const About = () => {
             long-term physical performance, each programme is carefully tailored to your body, lifestyle and goals.
           </p>
           <p>
-            Walter works closely with evidence-based rehabilitation principles to create structured, progressive
+            Our biokineticist works closely with evidence-based rehabilitation principles to create structured, progressive
             exercise programmes that support recovery, improve movement efficiency and build long-term resilience.
           </p>
           <p>
-            With a long-standing personal background in athletics and track, Walter brings a runner's
-            understanding to every gait analysis and biomechanics assessment. His interest in 5km and 10km
-            performance, combined with clinical training in running biomechanics, means he can identify the
+            With a long-standing personal background in athletics and track, our movement specialist brings a runner's
+            understanding to every gait analysis and biomechanics assessment. A deep interest in 5km and 10km
+            performance, combined with clinical training in running biomechanics, means we can identify the
             subtle movement patterns that contribute to inefficiency, overload and recurring injury — and
             build targeted interventions that improve both performance and durability.
           </p>
           <p>
             Whether you're a competitive runner looking to shave minutes off your time, a recreational jogger
-            dealing with recurring niggles, or someone returning to running after injury, Walter's approach
+            dealing with recurring niggles, or someone returning to running after injury, our approach
             combines running gait analysis, posture and technique assessment, and progressive loading to help
             you run with more efficiency and less risk.
           </p>
         </div>
-        <img src="https://images.pexels.com/photos/34794734/pexels-photo-34794734.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Running gait analysis and biomechanics assessment" loading="lazy" className="rounded-xl aspect-[4/3] object-cover w-full" />
+        <img src="https://images.pexels.com/photos/8460228/pexels-photo-8460228.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Running gait analysis and biomechanics assessment" loading="lazy" className="rounded-xl aspect-[4/3] object-cover w-full" />
       </section>
 
       {/* Stats */}
-      <section className="container-x py-16 md:py-20">
+      <section className="container-x py-14 md:py-16">
         <StatsBand />
       </section>
 
       {/* Tagline */}
-      <section className="container-x py-16 md:py-20">
+      <section className="container-x py-14 md:py-16">
         <h2 className="text-4xl md:text-6xl font-serif text-foreground/10 leading-tight">
           Intelligent movement.
           <br />

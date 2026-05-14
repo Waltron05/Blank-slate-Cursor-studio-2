@@ -108,7 +108,7 @@ const Blog = () => {
             <span className="text-foreground/40">Latest</span> Articles
           </h2>
           <p className="text-sm text-muted-foreground max-w-sm">
-            Practical insights from Walter on movement, recovery and lifelong health.
+            Practical insights from our biokineticist on movement, recovery and lifelong health.
           </p>
         </div>
 

@@ -53,7 +53,7 @@ const Footer = () => {
             Book your <span className="italic">session</span> today
           </h3>
           <p className="mt-3 text-cream/55 text-sm max-w-md leading-relaxed">
-            Take the first step toward better movement. Walter is ready to help.
+            Take the first step toward better movement. Our biokineticist is ready to help.
           </p>
           <div className="mt-5 flex flex-wrap gap-2.5">
             <Link to="/book" className="btn-pill bg-cream text-forest hover:bg-cream-dark font-semibold text-[13px]">

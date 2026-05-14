@@ -81,7 +81,7 @@ const BookingWidget = ({ variant = "light" }: Props) => {
       return;
     }
     toast.success("Booking request received", {
-      description: `${sessions.find((s) => s.id === session)?.label} • ${selectedDate.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })} at ${selectedTime}. Walter will confirm shortly.`,
+      description: `${sessions.find((s) => s.id === session)?.label} • ${selectedDate.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })} at ${selectedTime}. Our biokineticist will confirm shortly.`,
     });
     setSelectedDate(null);
     setSelectedTime(null);
@@ -107,7 +107,7 @@ const BookingWidget = ({ variant = "light" }: Props) => {
         Book your <span className="italic">session</span>
       </h2>
       <p className={cn("mb-8 text-sm", isDark ? "text-cream/60" : "text-muted-foreground")}>
-        Choose a session, pick a date and an available time. Walter will confirm via email.
+        Choose a session, pick a date and an available time. Our biokineticist will confirm via email.
       </p>
 
       {/* Session select */}
@@ -304,7 +304,7 @@ const BookingWidget = ({ variant = "light" }: Props) => {
           <Check className="h-3.5 w-3.5" /> Confirm booking
         </button>
         <p className={cn("text-xs mt-3", isDark ? "text-cream/40" : "text-muted-foreground/70")}>
-          Sessions take place at our Bloubergstrand studio. Walter will email you to confirm.
+          Sessions take place at our Bloubergstrand studio. Our biokineticist will email you to confirm.
         </p>
       </form>
     </div>

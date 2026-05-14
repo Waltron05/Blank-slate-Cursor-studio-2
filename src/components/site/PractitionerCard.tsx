@@ -27,7 +27,7 @@ const PractitionerCard = () => {
           <div className="relative aspect-[4/5] md:aspect-auto rounded-xl overflow-hidden bg-cream-dark">
             <img
               src={practitionerImg}
-              alt="Walter Garner — Senior Biokineticist"
+              alt="Senior Biokineticist at BioPlex"
               loading="lazy"
               className="absolute inset-0 h-full w-full object-cover"
             />
@@ -61,7 +61,7 @@ const PractitionerCard = () => {
                 to="/book"
                 className="btn-pill bg-cream text-forest hover:bg-cream-dark text-[13px] font-semibold"
               >
-                Book with Walter
+                Book a session
               </Link>
               <Link
                 to="/about"

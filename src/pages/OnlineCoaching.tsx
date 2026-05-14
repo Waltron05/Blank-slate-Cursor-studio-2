@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowLeft, Check, Phone } from "lucide-react";
+import { Check, Laptop, Phone, Wifi } from "lucide-react";
 import SiteLayout from "@/components/site/SiteLayout";
 import Reveal from "@/components/site/Reveal";
 import PageHero from "@/components/site/PageHero";
@@ -36,7 +36,13 @@ const outcomes =
   "Improved fitness, strength gains, better movement patterns, and sustained progress toward your goals";
 
 const personalized =
-  "Every programme is tailored to your fitness level, equipment availability, space constraints, and personal objectives. Walter works closely with you to ensure success.";
+  "Every programme is tailored to your fitness level, equipment availability, space constraints, and personal objectives. Our biokineticist works closely with you to ensure success.";
+
+const setupItems = [
+  { icon: Laptop, label: "Laptop, tablet or phone with camera" },
+  { icon: Wifi, label: "Stable internet connection" },
+  { icon: Laptop, label: "Google Meet link (sent before your session)" },
+];
 
 const OnlineCoaching = () => (
   <SiteLayout>
@@ -45,7 +51,7 @@ const OnlineCoaching = () => (
       eyebrow="Our Services"
       title={
         <>
-          Online <span className="italic">Personal</span> Coaching
+          Online Coaching <span className="italic">&</span> Personal Training
         </>
       }
       description="Personal coaching delivered live via video — wherever you train."
@@ -167,6 +173,78 @@ const OnlineCoaching = () => (
           </Reveal>
         </div>
       </aside>
+    </section>
+
+    {/* How Online Sessions Work */}
+    <section className="container-x py-20 md:py-24">
+      <div className="max-w-2xl mb-10">
+        <h2 className="text-3xl md:text-[2.75rem] font-serif leading-[1.15] mb-4">
+          How online <span className="italic">sessions</span> work
+        </h2>
+        <p className="text-muted-foreground text-[15px] leading-relaxed">
+          Joining an online coaching session is simple. All you need is a device with a camera,
+          a stable internet connection, and enough space to move. Here's a quick look at what to expect.
+        </p>
+      </div>
+
+      <div className="grid md:grid-cols-2 gap-8 items-center">
+        <div className="relative rounded-2xl overflow-hidden aspect-video bg-forest">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="absolute inset-0 h-full w-full object-cover"
+            poster="https://images.pexels.com/photos/37184170/pexels-photo-37184170.jpeg?auto=compress&cs=tinysrgb&w=800"
+          >
+            <source src="https://videos.pexels.com/video-files/6525517/6525517-hd_1080_1920_30fps.mp4" type="video/mp4" />
+          </video>
+          <div className="absolute inset-0 bg-forest-deep/15" />
+        </div>
+
+        <div className="space-y-6">
+          <div>
+            <h3 className="font-serif text-xl mb-3">What you'll need</h3>
+            <ul className="space-y-3">
+              {setupItems.map((item) => (
+                <li key={item.label} className="flex gap-3 text-foreground/85 text-[15px]">
+                  <item.icon className="h-4 w-4 mt-1 text-forest shrink-0" />
+                  <span>{item.label}</span>
+                </li>
+              ))}
+              <li className="flex gap-3 text-foreground/85 text-[15px]">
+                <span className="mt-2 h-1.5 w-1.5 rounded-full bg-forest shrink-0" />
+                <span>Exercise mat and comfortable training clothes</span>
+              </li>
+              <li className="flex gap-3 text-foreground/85 text-[15px]">
+                <span className="mt-2 h-1.5 w-1.5 rounded-full bg-forest shrink-0" />
+                <span>Any equipment you have (dumbbells, bands, or just bodyweight)</span>
+              </li>
+              <li className="flex gap-3 text-foreground/85 text-[15px]">
+                <span className="mt-2 h-1.5 w-1.5 rounded-full bg-forest shrink-0" />
+                <span>A sweat towel and water bottle</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="font-serif text-xl mb-3">Your first session</h3>
+            <p className="text-foreground/75 leading-relaxed text-[15px]">
+              We'll start with a consultation to understand your goals, movement history and any
+              current limitations. Your biokineticist will then guide you through a live session
+              with real-time form correction, exercise demonstration and programme adjustments —
+              just as you'd receive in the studio.
+            </p>
+          </div>
+
+          <Link
+            to="/book"
+            className="btn-pill bg-forest text-cream hover:bg-forest-deep text-[13px] font-semibold inline-flex"
+          >
+            Book your first session
+          </Link>
+        </div>
+      </div>
     </section>
 
     {/* Bottom CTA */}

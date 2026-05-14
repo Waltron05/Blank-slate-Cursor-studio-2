@@ -116,7 +116,7 @@ const Home = () => {
       </section>
 
       {/* INTRO */}
-      <section className="container-x py-24 md:py-32 grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+      <section className="container-x py-20 md:py-24 grid md:grid-cols-2 gap-12 md:gap-20 items-center">
         <Reveal>
           <h2 className="text-3xl md:text-[2.75rem] lg:text-5xl font-serif leading-[1.15]">
             Your body <span className="italic font-light text-foreground/50">is your most</span>
@@ -147,8 +147,8 @@ const Home = () => {
       </section>
 
       {/* CONNECTED CARE */}
-      <section className="container-x py-24 md:py-32">
-        <div className="max-w-2xl mb-14">
+      <section className="container-x py-20 md:py-24">
+        <div className="max-w-2xl mb-10">
           <AnimatedHeading
             as="h2"
             className="text-3xl md:text-[2.75rem] lg:text-5xl leading-[1.15]"
@@ -158,7 +158,7 @@ const Home = () => {
           <Reveal delay={300}>
             <p className="mt-6 text-muted-foreground text-[15px] max-w-md leading-relaxed">
               From the first assessment through to long-term programming, every step of your journey
-              is delivered personally by Walter — keeping your care continuous, accountable and tailored.
+              is delivered personally by our biokineticist — keeping your care continuous, accountable and tailored.
             </p>
           </Reveal>
         </div>
@@ -198,8 +198,8 @@ const Home = () => {
       </section>
 
       {/* SERVICES ACCORDION */}
-      <section className="container-x py-16 md:py-20">
-        <div className="mb-10">
+      <section className="container-x py-14 md:py-16">
+        <div className="mb-8">
           <h2 className="text-3xl md:text-[2.75rem] font-serif max-w-3xl leading-[1.15]">
             <span className="text-foreground/35">Discover</span> our specialist
             <br />services <span className="italic">at a glance</span>
@@ -209,7 +209,7 @@ const Home = () => {
       </section>
 
       {/* SECTION BREAK CTA */}
-      <section className="container-x py-16 md:py-20">
+      <section className="container-x py-14 md:py-16">
         <div className="bg-forest text-cream rounded-2xl p-8 md:p-12 flex flex-col md:flex-row md:items-center justify-between gap-6 text-center md:text-left">
           <div>
             <h3 className="text-2xl md:text-3xl font-serif">
@@ -232,19 +232,19 @@ const Home = () => {
       </section>
 
       {/* STUDIO */}
-      <section className="container-x py-24 md:py-32">
-        <h2 className="text-center text-3xl md:text-[2.75rem] font-serif mb-14 leading-[1.15]">
-          One Biokineticist. <span className="italic">One Purpose.</span>
+      <section className="container-x py-20 md:py-24">
+        <h2 className="text-center text-3xl md:text-[2.75rem] font-serif mb-10 leading-[1.15]">
+          The Biokinetics <span className="italic">Practice</span>
         </h2>
 
-        <div className="bg-forest text-cream rounded-2xl overflow-hidden grid md:grid-cols-2">
-          <img src="https://images.pexels.com/photos/14440147/pexels-photo-14440147.jpeg?auto=compress&cs=tinysrgb&w=800" alt="BioPlex Bloubergstrand private studio" loading="lazy" className="h-full w-full object-cover min-h-[280px]" />
-          <div className="p-8 md:p-12 flex flex-col justify-center">
+        <div className="bg-forest text-cream rounded-2xl overflow-hidden grid md:grid-cols-5">
+          <img src="https://images.pexels.com/photos/37184170/pexels-photo-37184170.jpeg?auto=compress&cs=tinysrgb&w=800" alt="BioPlex Bloubergstrand private studio" loading="lazy" className="md:col-span-2 h-full w-full object-cover min-h-[280px]" />
+          <div className="md:col-span-3 p-8 md:p-12 flex flex-col justify-center">
             <p className="text-[11px] uppercase tracking-[0.15em] text-cream/50 mb-3">Our Studio</p>
             <h3 className="text-2xl md:text-3xl font-serif mb-4">Bloubergstrand</h3>
             <p className="text-cream/65 text-sm leading-relaxed mb-8">
               A premium private biokinetics studio in Bloubergstrand — every assessment,
-              rehabilitation and performance session delivered personally by Walter.
+              rehabilitation and performance session delivered personally by our biokineticist.
             </p>
             <div className="grid grid-cols-2 gap-4 text-sm mb-8">
               <div>
@@ -264,7 +264,7 @@ const Home = () => {
       </section>
 
       {/* STATS */}
-      <section className="container-x py-16 md:py-20">
+      <section className="container-x py-14 md:py-16">
         <StatsBand />
       </section>
 
@@ -272,7 +272,7 @@ const Home = () => {
       <PractitionerCard />
 
       {/* CORPORATE CTA */}
-      <section className="container-x py-16 md:py-20">
+      <section className="container-x py-14 md:py-16">
         <Reveal delay={150}>
           <div className="bg-forest text-cream rounded-2xl p-8 md:p-12 hover-lift h-full">
             <p className="text-[11px] uppercase tracking-[0.15em] mb-3 text-cream/50">Corporate Wellness</p>

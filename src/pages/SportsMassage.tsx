@@ -36,7 +36,7 @@ const outcomes =
   "Better muscle recovery, improved mobility, reduced pain and tension, and faster return to training";
 
 const personalized =
-  "Each massage is tailored to your specific needs, problem areas, and recovery goals. Walter adapts the approach based on your feedback.";
+  "Each massage is tailored to your specific needs, problem areas, and recovery goals. Our biokineticist adapts the approach based on your feedback.";
 
 const SportsMassage = () => (
   <SiteLayout>

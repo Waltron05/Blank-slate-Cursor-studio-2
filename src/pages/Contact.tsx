@@ -35,7 +35,7 @@ const Contact = () => {
   const onSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     toast.success("Thanks — your enquiry has been received.", {
-      description: "Walter will be in touch within one working day.",
+      description: "Our biokineticist will be in touch within one working day.",
     });
     setForm({ name: "", email: "", phone: "", reason: reasons[0], message: "" });
   };
@@ -50,7 +50,7 @@ const Contact = () => {
             Let's start your <span className="italic">movement</span> journey
           </>
         }
-        description="Book an assessment, ask a question or send Walter a message — he'll respond personally."
+        description="Book an assessment, ask a question or send our biokineticist a message — we respond personally."
         height="short"
       />
 
@@ -112,7 +112,7 @@ const Contact = () => {
                 Send us a <span className="italic">message</span>
               </h2>
               <p className="text-muted-foreground text-[15px] mb-8">
-                Fill in the form and Walter will respond personally.
+                Fill in the form and our biokineticist will respond personally.
               </p>
 
               <div className="grid md:grid-cols-2 gap-4">
@@ -215,7 +215,7 @@ const Contact = () => {
               <div className="bg-card border border-border/40 rounded-xl p-6">
                 <h3 className="text-lg font-serif mb-2.5">Book online</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-                  Prefer to skip the form? Pick a time directly from Walter's live calendar and
+                  Prefer to skip the form? Pick a time directly from our live calendar and
                   confirm your session in under a minute.
                 </p>
                 <a href="/book" className="btn-pill bg-forest text-cream hover:bg-forest-deep text-[13px]">

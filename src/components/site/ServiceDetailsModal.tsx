@@ -38,7 +38,7 @@ const serviceDetails: Record<string, ServiceDetail> = {
       "Real-time expert guidance",
     ],
     outcomes: "Improved fitness, strength gains, better movement patterns, and sustained progress toward your goals",
-    personalized: "Every programme is tailored to your fitness level, equipment availability, space constraints, and personal objectives. Walter works closely with you to ensure success.",
+    personalized: "Every programme is tailored to your fitness level, equipment availability, space constraints, and personal objectives. Our biokineticist works closely with you to ensure success.",
   },
   "Rehabilitation": {
     title: "Rehabilitation & Recovery",
@@ -65,7 +65,7 @@ const serviceDetails: Record<string, ServiceDetail> = {
       "Expert oversight throughout recovery",
     ],
     outcomes: "Full functional recovery, restored movement quality, pain reduction, and return to desired activities with confidence",
-    personalized: "Rehabilitation is highly individualised. Walter assesses your specific condition and creates a progressive programme matched to your recovery stage.",
+    personalized: "Rehabilitation is highly individualised. Our biokineticist assesses your specific condition and creates a progressive programme matched to your recovery stage.",
   },
   "Performance": {
     title: "Performance Conditioning",
@@ -92,7 +92,7 @@ const serviceDetails: Record<string, ServiceDetail> = {
       "Sport-specific skill development",
     ],
     outcomes: "Enhanced athletic performance, increased competitive advantage, improved endurance, and achievement of personal fitness goals",
-    personalized: "Performance programmes are designed around your specific sport or activity. Walter creates sport-specific conditioning tailored to your level and goals.",
+    personalized: "Performance programmes are designed around your specific sport or activity. Our biokineticist creates sport-specific conditioning tailored to your level and goals.",
   },
   "Sports Massage": {
     title: "Sports Massage Therapy",
@@ -119,7 +119,7 @@ const serviceDetails: Record<string, ServiceDetail> = {
       "Improved circulation and blood flow",
     ],
     outcomes: "Better muscle recovery, improved mobility, reduced pain and tension, and faster return to training",
-    personalized: "Each massage is tailored to your specific needs, problem areas, and recovery goals. Walter adapts the approach based on your feedback.",
+    personalized: "Each massage is tailored to your specific needs, problem areas, and recovery goals. Our biokineticist adapts the approach based on your feedback.",
   },
 };
 

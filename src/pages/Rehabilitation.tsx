@@ -36,7 +36,7 @@ const outcomes =
   "Full functional recovery, restored movement quality, pain reduction, and return to desired activities with confidence";
 
 const personalized =
-  "Rehabilitation is highly individualised. Walter assesses your specific condition and creates a progressive programme matched to your recovery stage.";
+  "Rehabilitation is highly individualised. Our biokineticist assesses your specific condition and creates a progressive programme matched to your recovery stage.";
 
 const Rehabilitation = () => (
   <SiteLayout>

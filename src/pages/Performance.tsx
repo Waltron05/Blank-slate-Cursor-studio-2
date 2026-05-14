@@ -36,7 +36,7 @@ const outcomes =
   "Enhanced athletic performance, increased competitive advantage, improved endurance, and achievement of personal fitness goals";
 
 const personalized =
-  "Performance programmes are designed around your specific sport or activity. Walter creates sport-specific conditioning tailored to your level and goals.";
+  "Performance programmes are designed around your specific sport or activity. Our biokineticist creates sport-specific conditioning tailored to your level and goals.";
 
 const Performance = () => (
   <SiteLayout>
