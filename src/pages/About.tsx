@@ -35,10 +35,10 @@ const About = () => {
       </div>
 
       {/* Mission */}
-      <section className="container-x py-18 md:py-22">
+      <section className="container-x py-20 md:py-24">
         <Reveal>
           <div className="bg-forest text-cream rounded-2xl p-8 md:p-14 grid md:grid-cols-2 gap-10 items-stretch">
-            <img src="https://images.pexels.com/photos/4506166/pexels-photo-4506166.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Biokineticist assisting client with rehabilitation" loading="lazy" className="rounded-xl w-full h-full object-cover" />
+            <img src="https://images.pexels.com/photos/20860619/pexels-photo-20860619.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Biokineticist assisting client with rehabilitation" loading="lazy" className="rounded-xl w-full h-full object-cover" />
             <div className="flex flex-col justify-center">
               <h2 className="text-2xl md:text-[2.5rem] font-serif leading-[1.2] mb-6 text-cream">
                 At BioPlex, <span className="italic text-cream/95">we believe intelligent movement is one of the most powerful tools</span> for long-term health, rehabilitation and performance.
@@ -74,9 +74,8 @@ const About = () => {
         </Reveal>
       </section>
 
-
       {/* BioPlex Experience video */}
-      <section className="container-x py-18 md:py-22">
+      <section className="container-x py-20 md:py-24">
         <h2 className="text-center text-3xl md:text-[2.75rem] font-serif mb-8 leading-[1.15]">
           The <span className="italic">BioPlex Experience</span> Overview
         </h2>
@@ -96,7 +95,7 @@ const About = () => {
       </section>
 
       {/* Origin */}
-      <section className="container-x py-12 md:py-14 grid md:grid-cols-2 gap-12 items-center">
+      <section className="container-x py-20 md:py-24 grid md:grid-cols-2 gap-12 items-center">
         <div className="space-y-4 text-muted-foreground leading-relaxed text-[15px]">
           <p>
             Every BioPlex journey begins with a detailed biomechanical and movement assessment to better
@@ -128,12 +127,12 @@ const About = () => {
       </section>
 
       {/* Stats */}
-      <section className="container-x py-12 md:py-14">
+      <section className="container-x py-14 md:py-16">
         <StatsBand />
       </section>
 
       {/* Tagline */}
-      <section className="container-x py-12 md:py-14">
+      <section className="container-x py-14 md:py-16">
         <h2 className="text-4xl md:text-6xl font-serif text-foreground/10 leading-tight">
           Intelligent movement.
           <br />

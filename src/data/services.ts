@@ -1,11 +1,3 @@
-import assessmentImg from "@/assets/service-assessment.jpg";
-import rehabImg from "@/assets/service-rehab.jpg";
-import trainingImg from "@/assets/service-training.jpg";
-import mobilityImg from "@/assets/service-mobility.jpg";
-import onlineImg from "@/assets/service-online.jpg";
-import postureImg from "@/assets/service-posture.jpg";
-import massageImg from "@/assets/service-massage.jpg";
-
 export type Service = {
   slug: string;
   title: string;
@@ -23,7 +15,7 @@ export const services: Service[] = [
     title: "Initial Assessment",
     shortDescription:
       "A comprehensive evaluation of movement, posture, strength, and mobility to identify limitations and create a personalised plan.",
-    image: assessmentImg,
+    image: "https://images.pexels.com/photos/20860581/pexels-photo-20860581.jpeg?auto=compress&cs=tinysrgb&w=800",
     longDescription: [
       "Your initial biokinetic assessment is the foundation of every program we build. We take time to understand your medical history, lifestyle, training background, and the goals that brought you through our doors.",
       "Through a structured movement screen, postural analysis, joint range testing, and functional strength evaluation, we identify the imbalances, restrictions, and patterns that may be limiting your performance or contributing to pain.",
@@ -49,7 +41,7 @@ export const services: Service[] = [
     title: "Injury Rehabilitation",
     shortDescription:
       "Exercise-based rehabilitation for back, knee, shoulder, and ankle injuries — focused on safe recovery and long-term results.",
-    image: rehabImg,
+    image: "https://images.pexels.com/photos/20860616/pexels-photo-20860616.jpeg?auto=compress&cs=tinysrgb&w=800",
     longDescription: [
       "Injury rehabilitation is where biokinetics shines. We bridge the gap between medical treatment and full return to activity using structured, exercise-based programs grounded in evidence.",
       "Each phase progressively rebuilds strength, control, and confidence around the injured area, while addressing the underlying mechanics that contributed to the issue in the first place.",
@@ -75,7 +67,7 @@ export const services: Service[] = [
     title: "Personal Training & Clinical Fitness",
     shortDescription:
       "One-on-one training that combines strength, mobility, and conditioning with a biokinetics approach.",
-    image: trainingImg,
+    image: "https://images.pexels.com/photos/20860623/pexels-photo-20860623.jpeg?auto=compress&cs=tinysrgb&w=800",
     longDescription: [
       "Personal training with a biokineticist is fundamentally different from generic gym coaching. Every session is built on your assessment, with intent placed on how you move — not just what you lift.",
       "We blend strength training, mobility work, and conditioning into a balanced program that improves how your body performs while protecting it from overload.",
@@ -101,7 +93,7 @@ export const services: Service[] = [
     title: "Injury Prevention & Mobility",
     shortDescription:
       "Targeted programs designed to improve flexibility, correct muscle imbalances, and reduce the risk of injury.",
-    image: mobilityImg,
+    image: "https://images.pexels.com/photos/5485460/pexels-photo-5485460.jpeg?auto=compress&cs=tinysrgb&w=800",
     longDescription: [
       "Most injuries don't happen suddenly — they build over months of small imbalances, missed mobility, and overlooked weaknesses. Injury prevention work catches those issues before they become setbacks.",
       "We use targeted mobility drills, activation work, and corrective exercise to address the specific patterns relevant to your sport, training, or lifestyle.",
@@ -127,7 +119,7 @@ export const services: Service[] = [
     title: "Online Coaching",
     shortDescription:
       "Personalised online training programs with ongoing guidance, progress tracking, and support.",
-    image: onlineImg,
+    image: "https://images.pexels.com/photos/6593718/pexels-photo-6593718.jpeg?auto=compress&cs=tinysrgb&w=800",
     longDescription: [
       "Online coaching gives you access to professional biokinetic guidance wherever you are. Programs are written specifically for you — your goals, your equipment, your schedule.",
       "You'll receive structured workouts through our coaching platform, with clear video demonstrations and progress tracking built in.",
@@ -153,7 +145,7 @@ export const services: Service[] = [
     title: "Posture & Movement Correction",
     shortDescription:
       "Focused sessions to improve posture, alignment, and movement patterns for better performance and reduced pain.",
-    image: postureImg,
+    image: "https://images.pexels.com/photos/20860586/pexels-photo-20860586.jpeg?auto=compress&cs=tinysrgb&w=800",
     longDescription: [
       "Modern lifestyles put real strain on the body — long hours sitting, repetitive movement, and limited variety can quietly reshape how you stand, walk, and lift.",
       "Our posture and movement correction sessions identify the dominant patterns driving discomfort, and rebuild more efficient ones through deliberate, repeatable exercise.",
@@ -179,7 +171,7 @@ export const services: Service[] = [
     title: "Sports Massage Therapy",
     shortDescription:
       "Hands-on treatment to reduce muscle tension, improve recovery, and enhance performance.",
-    image: massageImg,
+    image: "https://images.pexels.com/photos/29807420/pexels-photo-29807420.jpeg?auto=compress&cs=tinysrgb&w=800",
     longDescription: [
       "Sports massage is a powerful complement to active rehabilitation and training. Targeted soft-tissue work releases tension, improves circulation, and supports the body's recovery process.",
       "Each session is tailored to what your body needs that day — whether that's deep work on tight calves before a race, or a flushing session after a heavy training week.",

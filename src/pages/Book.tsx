@@ -8,7 +8,7 @@ const Book = () => {
   return (
     <SiteLayout>
       <PageHero
-        image="https://images.pexels.com/photos/25596776/pexels-photo-25596776.jpeg?auto=compress&cs=tinysrgb&w=1200"
+        image="https://images.pexels.com/photos/20860590/pexels-photo-20860590.jpeg?auto=compress&cs=tinysrgb&w=1200"
         eyebrow="Online booking"
         title={
           <>
