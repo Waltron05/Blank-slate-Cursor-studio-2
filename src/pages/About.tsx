@@ -1,11 +1,20 @@
 import SiteLayout from "@/components/site/SiteLayout";
 import PageHero from "@/components/site/PageHero";
-
 import StatsBand from "@/components/site/StatsBand";
-import PractitionerCard from "@/components/site/PractitionerCard";
 import Reveal from "@/components/site/Reveal";
 import { Link } from "react-router-dom";
 import heroPoster from "@/assets/hero-about-studio.jpg";
+import practitionerImg from "@/assets/team-1.jpg";
+
+const credentials = [
+  "BA Honours in Biokinetics: Orthopaedic Rehabilitation",
+  "BA in Human Movement Science",
+  "Registered HPCSA",
+  "Member of BASA",
+  "13+ years Movement & Performance Coaching",
+  "Advanced Posture Restoration Certified",
+  "First Aid and CPR Certified",
+];
 
 const About = () => {
   return (
@@ -34,41 +43,50 @@ const About = () => {
         </div>
       </div>
 
-      {/* Mission */}
+      {/* Walter Garner — Centered Profile & Story */}
       <section className="container-x py-20 md:py-24">
         <Reveal>
-          <div className="bg-forest text-cream rounded-2xl p-8 md:p-14 grid md:grid-cols-2 gap-10 items-stretch">
-            <img src="https://images.pexels.com/photos/20860619/pexels-photo-20860619.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Biokineticist assisting client with rehabilitation" loading="lazy" className="rounded-xl w-full h-full object-cover" />
-            <div className="flex flex-col justify-center">
-              <h2 className="text-2xl md:text-[2.5rem] font-serif leading-[1.2] mb-6 text-cream">
-                At BioPlex, <span className="italic text-cream/95">we believe intelligent movement is one of the most powerful tools</span> for long-term health, rehabilitation and performance.
-              </h2>
-              <p className="text-cream/80 mb-4 leading-relaxed text-[15px]">
-                Led by a registered Biokineticist with a background in Human Movement Science
-                and Orthopaedic Rehabilitation, BioPlex combines evidence-based rehabilitation, movement
-                analysis and personalised exercise therapy to help clients move better, recover stronger and
-                perform with confidence.
-              </p>
-              <p className="text-cream/80 mb-4 leading-relaxed text-[15px]">
-                Biokinetics uses exercise as medicine — targeting the root causes of pain and dysfunction
-                rather than just managing symptoms. Whether you're dealing with chronic lower back pain,
-                recovering from knee or shoulder surgery, or struggling with postural decline from years of
-                desk work, a structured exercise programme can restore the strength, mobility and control
-                your body needs to function without compensation.
-              </p>
-              <p className="text-cream/80 mb-4 leading-relaxed text-[15px]">
-                For athletes and active individuals, biokinetics bridges the gap between injury and full
-                return to sport. We rebuild the physical qualities that matter most — power, endurance,
-                movement efficiency and tissue resilience — so you return not just recovered, but better
-                prepared than before.
-              </p>
-              <p className="text-cream/80 mb-6 leading-relaxed text-[15px]">
-                Beyond rehabilitation, biokinetics plays a vital role in injury prevention, posture correction,
-                biomechanical efficiency and long-term wellness. By identifying movement limitations and
-                muscular imbalances before they become injuries, we help you build a body that moves well,
-                ages well, and performs at its best for the long haul.
-              </p>
-              <Link to="/book" className="btn-pill bg-cream text-forest hover:bg-cream-dark text-[13px] self-start">Make a booking</Link>
+          <div className="max-w-2xl mx-auto text-center">
+            <div className="mx-auto mb-6 h-52 w-52 md:h-60 md:w-60 rounded-2xl overflow-hidden ring-2 ring-mint-light/40 shadow-soft">
+              <img
+                src={practitionerImg}
+                alt="Walter Garner — Biokineticist & Movement Specialist"
+                className="h-full w-full object-cover"
+              />
+            </div>
+
+            <h2 className="font-serif text-3xl md:text-4xl mb-2">Walter Garner</h2>
+            <p className="text-forest font-medium text-sm uppercase tracking-[0.12em] mb-6">Biokineticist & Movement Specialist</p>
+
+            <div className="flex flex-wrap justify-center gap-2 mb-10">
+              {credentials.map((c) => (
+                <span
+                  key={c}
+                  className="pill bg-mint-light/40 border-mint/25 text-forest text-[10px] md:text-[11px]"
+                >
+                  {c}
+                </span>
+              ))}
+            </div>
+          </div>
+        </Reveal>
+
+        <Reveal delay={150}>
+          <div className="max-w-2xl mx-auto space-y-5 text-foreground/80 leading-[1.8] text-[15px]">
+            <p>
+              Walter didn't arrive at biokinetics by accident. Growing up with a deep passion for sport and the human body, he spent over a decade working as a sport scientist, personal trainer and human movement science specialist before completing his BA Honours in Biokinetics with a specialisation in Orthopaedic Rehabilitation. That 13-year foundation in movement, performance and coaching gave him something most clinicians don't have — a real understanding of what it feels like to train hard, get injured, and need to come back stronger.
+            </p>
+            <p>
+              What drives Walter is simple: he believes that intelligent, evidence-based movement is one of the most powerful medicines available. He has personally guided rehabilitation programs for over 160 patients, achieving measurable improvements in mobility and strength — and a 90% patient satisfaction rate. Whether he is working with someone recovering from ACL surgery, managing a chronic condition like diabetes or cardiovascular disease, or helping an athlete return to peak performance, Walter brings the same level of care, precision and commitment to every session.
+            </p>
+            <p>
+              Walter has a particular passion for working with people who feel let down by generic gym programs or who have been told to 'just rest' after an injury. He works closely with physicians, physiotherapists and other healthcare professionals to make sure every client receives comprehensive, connected care — not an isolated session. His clients range from desk-bound professionals dealing with chronic back pain, to competitive athletes, to patients managing long-term conditions through exercise as medicine.
+            </p>
+
+            <div className="pt-4 text-center">
+              <Link to="/book" className="btn-pill bg-forest text-cream hover:bg-forest-deep text-[13px] font-semibold">
+                Book a session with Walter
+              </Link>
             </div>
           </div>
         </Reveal>
@@ -139,8 +157,6 @@ const About = () => {
           <span className="italic">Individual results.</span>
         </h2>
       </section>
-
-      <PractitionerCard />
     </SiteLayout>
   );
 };

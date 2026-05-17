@@ -4,8 +4,8 @@ import Reveal from "./Reveal";
 import practitionerImg from "@/assets/team-1.jpg";
 
 const credentials = [
-  "BA Honours in Biokinetics: Orthopaedic Rehabilitation — UWC University (2021)",
-  "BA in Human Movement Science — NMMU University (2012)",
+  "BA Honours in Biokinetics: Orthopaedic Rehabilitation",
+  "BA in Human Movement Science",
   "Registered with the Health Professions Council of South Africa (HPCSA)",
   "Member of the Biokinetics Association of South Africa (BASA)",
   "13+ years in movement, fitness and performance coaching",
@@ -39,16 +39,8 @@ const PractitionerCard = () => {
             <h3 className="font-serif text-2xl md:text-4xl mb-1.5">Walter Garner</h3>
             <p className="italic text-cream/70 text-sm mb-6">Biokineticist & Movement Specialist</p>
 
-            <p className="text-cream/80 leading-relaxed mb-5 text-[15px]">
-              Walter didn't arrive at biokinetics by accident. Growing up with a deep passion for sport and the human body, he spent over a decade working as a sport scientist, personal trainer and Pilates instructor before completing his BA Honours in Biokinetics with a specialisation in Orthopaedic Rehabilitation at UWC. That 13-year foundation in movement, performance and coaching gave him something most clinicians don't have — a real understanding of what it feels like to train hard, get injured, and need to come back stronger.
-            </p>
-
-            <p className="text-cream/80 leading-relaxed mb-5 text-[15px]">
-              What drives Walter is simple: he believes that intelligent, evidence-based movement is one of the most powerful medicines available. He has personally guided rehabilitation programs for over 160 patients, achieving measurable improvements in mobility and strength — and a 90% patient satisfaction rate. Whether he is working with someone recovering from ACL surgery, managing a chronic condition like diabetes or cardiovascular disease, or helping an athlete return to peak performance, Walter brings the same level of care, precision and commitment to every session.
-            </p>
-
             <p className="text-cream/80 leading-relaxed mb-8 text-[15px]">
-              Walter has a particular passion for working with people who feel let down by generic gym programs or who have been told to 'just rest' after an injury. He works closely with physicians, physiotherapists and other healthcare professionals to make sure every client receives comprehensive, connected care — not an isolated session. His clients range from desk-bound professionals dealing with chronic back pain, to competitive athletes, to patients managing long-term conditions through exercise as medicine.
+              Walter Garner is a registered Biokineticist with over 13 years of experience in movement science, personal training and exercise rehabilitation. After completing his BA Honours in Biokinetics with a specialisation in Orthopaedic Rehabilitation, he has guided rehabilitation programs for over 160 patients — achieving a 90% satisfaction rate. Walter believes intelligent, evidence-based movement is one of the most powerful tools for long-term health. He works with everyone from post-surgical patients and chronic disease clients to competitive athletes and remote international clients through online coaching.
             </p>
 
             <ul className="space-y-2.5 mb-8">

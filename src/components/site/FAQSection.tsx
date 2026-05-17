@@ -8,49 +8,41 @@ import Reveal from "./Reveal";
 
 const faqs = [
   {
-    q: "What is biokinetics?",
-    a: "Biokinetics is a registered health profession that uses exercise as medicine. A biokineticist designs personalised exercise programmes to rehabilitate injuries, manage chronic conditions, and improve physical performance.",
+    q: "What is a biokineticist?",
+    a: "A biokineticist is a registered allied health professional who uses scientific exercise as medicine to treat and rehabilitate a wide range of conditions. Unlike a personal trainer or physiotherapist, a biokineticist specialises specifically in the prescription of exercise to improve physical functioning after injury, surgery or illness — and to manage chronic conditions such as diabetes, heart disease and arthritis. In South Africa, biokineticists are registered with the Health Professions Council of South Africa (HPCSA) and work closely alongside doctors, physiotherapists and surgeons as part of a multidisciplinary healthcare team.",
   },
   {
-    q: "What does a biokineticist do for a person?",
-    a: "A biokineticist assesses your movement, posture, strength, and flexibility and then designs a personalised exercise programme specifically for your body and goals. They work with people recovering from injuries, managing chronic conditions like diabetes or back pain, improving athletic performance, or simply wanting to move and feel better in everyday life.",
+    q: "Do I need a referral to see a biokineticist?",
+    a: "No referral is required to book a session at BioPlex. You are welcome to contact us directly and book your initial assessment online. However, if you have been referred by your doctor, physiotherapist or specialist, please bring your referral letter or any relevant medical reports to your first session — this helps Walter design the most appropriate and safe program for your specific condition from day one.",
   },
   {
-    q: "What is the difference between a biokineticist and a physiotherapist?",
-    a: "A physiotherapist focuses on the early stages of rehabilitation using hands-on treatment such as massage, manipulation, and electrotherapy. A biokineticist takes over in the final stage of rehabilitation using prescribed exercise to restore full function, strength, and movement. The two professions work together and complement each other very well.",
+    q: "Is biokinetics covered by medical aid?",
+    a: "Yes — biokinetics is recognised and covered by most major South African medical aids, including Discovery Health, Momentum, Bonitas, Medshield and others. The amount covered depends on your specific plan and available benefits. We recommend contacting your medical aid directly to confirm your biokinetics benefit allocation before your first session. Walter is registered with the HPCSA, which is the required registration for medical aid claims.",
   },
   {
-    q: "How do I set up for an online session?",
-    a: "For an online session you will need a smartphone, tablet, or laptop with a working camera and microphone. We use Google Meet for all virtual sessions. Once you have booked your session you will receive a Google Meet link via email. Simply click the link at your appointment time, make sure you have enough space around you to move, and wear comfortable exercise clothing.",
+    q: "What should I expect at my first session?",
+    a: "Your first session is a comprehensive Initial Assessment lasting approximately 80 minutes. Walter will take a detailed medical and lifestyle history, assess your posture, movement patterns, joint range of motion, muscle strength and functional capacity. From there he will explain his findings clearly and outline a personalised program plan with specific goals and measurable milestones. You do not need to bring any special equipment — just comfortable clothing and any relevant medical reports or scan results if you have them.",
   },
   {
-    q: "What do I need to join a Google Meet session?",
-    a: "You will need a stable internet connection, a device with a camera and microphone, and the free Google Meet app installed on your phone or tablet — or simply open meet.google.com on your laptop browser. No special equipment is needed. Your biokineticist will guide you through every exercise during the session.",
-  },
-  {
-    q: "How long is a session?",
-    a: "A standard session at BioPlex is approximately 45 to 60 minutes depending on the type of assessment or programme you are on.",
-  },
-  {
-    q: "What should I wear to my session?",
-    a: "Please wear comfortable exercise clothing and supportive training shoes. You will be doing movement assessments and exercises during your session.",
+    q: "Can I do sessions online if I am not based in Cape Town?",
+    a: "Absolutely. BioPlex offers fully professional online coaching and rehabilitation sessions via Google Meet for clients anywhere in South Africa and internationally. Online sessions are conducted exactly like in-person sessions — Walter will assess your movement on screen, prescribe a personalised program, and provide ongoing check-ins to monitor your progress and adjust your program as you improve. No special software is needed. Clients currently train remotely from the UK, Singapore, Hong Kong, Dubai and across South Africa.",
   },
   {
     q: "How many sessions will I need?",
-    a: "This depends on your individual goals and condition. After your initial assessment your biokineticist will recommend a personalised programme with a clear timeline.",
+    a: "This depends entirely on your individual condition, goals and starting point. Most rehabilitation clients attend between one and two sessions per week for an initial period of six to twelve weeks, after which progress is reassessed and the program is adjusted accordingly. Some clients continue with monthly check-ins for long-term maintenance, while others achieve their goals and are discharged with a home program to continue independently. Walter will give you a realistic timeline and expectation at your initial assessment.",
   },
   {
-    q: "Can biokinetics help with chronic pain or conditions?",
-    a: "Yes. Biokinetics is highly effective for managing chronic conditions such as lower back pain, arthritis, osteoporosis, diabetes, hypertension, and post-surgical rehabilitation. Exercise prescribed by a biokineticist is evidence-based and tailored specifically to your condition.",
+    q: "What conditions do you treat?",
+    a: "BioPlex treats a wide range of conditions including post-surgical rehabilitation (ACL, rotator cuff, hip and knee replacement), chronic lower back and neck pain, sports injuries and return-to-sport programs, cardiac rehabilitation, Type 2 diabetes management, hypertension, osteoarthritis, posture correction, and general strength and conditioning for health and performance. If you are unsure whether biokinetics is right for your condition, contact us and Walter will advise you honestly.",
   },
   {
-    q: "Where are you located?",
-    a: "Please visit our contact page for our full address and Google Maps location.",
+    q: "Is online biokinetics as effective as in-person sessions?",
+    a: "For the majority of conditions and goals, yes — online biokinetics is highly effective and delivers comparable results to in-person sessions. The assessment, program design and ongoing coaching are all conducted with the same level of professional rigour remotely as they are in studio. The key advantage of online sessions is accessibility — clients in different cities or countries can access the same quality of care without geographical limitations. Walter will always advise you honestly if your specific condition requires in-person assessment or treatment.",
   },
 ];
 
 const FAQSection = () => (
-  <section className="container-x py-24 md:py-32">
+  <section className="container-x py-20 md:py-24">
     <Reveal>
       <div className="max-w-2xl mx-auto">
         <span className="pill border-forest/15 bg-mint-light/30 text-forest mb-5 inline-block">
