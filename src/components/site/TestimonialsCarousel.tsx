@@ -4,52 +4,57 @@ import { cn } from "@/lib/utils";
 
 type Testimonial = {
   name: string;
+  descriptor: string;
   quote: string;
-  avatar: string;
-  gender: "f" | "m";
 };
 
 const testimonials: Testimonial[] = [
-  { name: "Sarah Mitchell", gender: "f", quote: "After my hip replacement surgery I was nervous about exercising again. The post-surgical rehabilitation programme at BioPlex gave me my confidence back. I'm now walking pain-free and stronger than ever." },
-  { name: "James Nkosi", gender: "m", quote: "I came in with a serious knee injury that had kept me off the field for months. The structured exercise rehabilitation plan was incredibly effective. I'm back playing rugby and feeling great." },
-  { name: "Priya Naidoo", gender: "f", quote: "The strength training programme completely transformed my body and my mindset. I've lost 12kg and I feel stronger and more confident than I ever have. Highly recommend BioPlex to anyone." },
-  { name: "Michael van der Berg", gender: "m", quote: "My shoulder had been causing me pain for over two years. After just eight weeks of targeted shoulder rehabilitation at BioPlex I have full range of motion back. The attention to detail here is outstanding." },
-  { name: "Lerato Dlamini", gender: "f", quote: "The biokinetics assessment was incredibly thorough. For the first time someone actually explained why I was in pain and gave me a proper plan to fix it. Life changing experience." },
-  { name: "Thomas Erasmus", gender: "m", quote: "I joined BioPlex for personal training and the results have been beyond what I expected. My trainer understood exactly what my body needed. Six months later I'm the fittest I've been in my life." },
-  { name: "Aisha Patel", gender: "f", quote: "Hip mobility was a major problem for me after years of sitting at a desk. The targeted hip mobility programme at BioPlex has completely changed how I move and feel every single day." },
-  { name: "Brendan Fourie", gender: "m", quote: "I was referred to BioPlex after my knee surgery and the rehabilitation programme was exceptional. Professional, evidence-based, and results-driven. I cannot recommend them highly enough." },
-  { name: "Nomvula Khumalo", gender: "f", quote: "The weight loss programme at BioPlex is unlike anything else I have tried. It is not just about exercise — it is about understanding your body. I have lost 18kg and kept it off for over a year." },
-  { name: "Dylan Hartley", gender: "m", quote: "As an athlete I needed a biokineticist who truly understood performance. Walter at BioPlex delivered a strength and conditioning programme that took my performance to a completely new level." },
-  { name: "Fatima Essop", gender: "f", quote: "I came to BioPlex after being told I needed surgery on my shoulder. After a dedicated rehabilitation programme I avoided surgery completely. I am so grateful for the expertise here." },
-  { name: "Gareth Swanepoel", gender: "m", quote: "The corporate wellness programme that BioPlex ran for our company was fantastic. Our team came back energised, more focused, and with real tools to manage their physical health at work." },
-  { name: "Zanele Mokoena", gender: "f", quote: "I started personal training at BioPlex with very little confidence. My trainer was patient, knowledgeable, and incredibly motivating. A year later I have completely transformed my health and lifestyle." },
-  { name: "Craig Pretorius", gender: "m", quote: "Walter helped me regain hip mobility I hadn't had in years. After a structured eight-week programme of targeted stretching and strengthening, I'm back to hiking and cycling without any discomfort." },
-  { name: "Nomsa Dube", gender: "f", quote: "The posture correction programme has made a real difference in my daily life. I no longer wake up with neck pain, and my colleagues have even noticed I sit taller at my desk. Truly professional care." },
-  { name: "Ryan Pillay", gender: "m", quote: "Walter assisted with my shoulder rehabilitation after a rotator cuff injury. The progressive loading approach was exactly what I needed — safe, structured, and incredibly effective. I'm back to full training now." },
-  { name: "Liesl Botha", gender: "f", quote: "After years of chronic lower back pain, I finally found a biokineticist who looked at the whole picture. The movement assessment identified problems I didn't even know I had. Six weeks in, the pain is nearly gone." },
-  { name: "David Mokoena", gender: "m", quote: "Walter's approach to rehabilitation and strengthening was incredibly professional. After ACL surgery, I was guided through every phase of recovery with clear milestones. I'm now back on the track and running pain-free." },
+  {
+    name: "Sarah M.",
+    descriptor: "Post-ACL Reconstruction, Cape Town",
+    quote: "After my ACL surgery I was terrified I would never run again. Walter built my rehab program from the ground up — methodical, progressive and always explained why each exercise mattered. Eight months later I completed my first 10km race. I genuinely could not have done it without him.",
+  },
+  {
+    name: "James T.",
+    descriptor: "Online Coaching Client, London UK",
+    quote: "I was sceptical about online biokinetics sessions but Walter made the whole process incredibly easy through Google Meets. His assessment was thorough, the program he designed fits perfectly around my schedule, and the results have been remarkable. Worth every cent.",
+  },
+  {
+    name: "Priya N.",
+    descriptor: "Chronic Lower Back Pain, Singapore",
+    quote: "I had been dealing with lower back pain for three years before I found BioPlex. Walter identified movement patterns my previous practitioners had completely missed. Within six weeks of following his program I was pain-free for the first time in years. His knowledge is exceptional.",
+  },
+  {
+    name: "Mark D.",
+    descriptor: "Cardiac Rehabilitation, Bloubergstrand",
+    quote: "Following my heart attack my cardiologist referred me to Walter for cardiac rehab. The care and professionalism he showed throughout my recovery gave me real confidence. He worked alongside my medical team seamlessly and I am now back to living a full, active life.",
+  },
+  {
+    name: "Leanne V.",
+    descriptor: "Corporate Wellness Client, Cape Town",
+    quote: "Our company brought Walter in for a corporate wellness assessment day and the feedback from staff was overwhelmingly positive. He has a rare ability to make complex movement science feel accessible and motivating. Several staff members have since booked individual sessions.",
+  },
+  {
+    name: "Ruan P.",
+    descriptor: "Rugby Player, Post-Shoulder Surgery, Stellenbosch",
+    quote: "I had a rotator cuff repair and needed to get back on the field. Walter designed a return-to-sport program that was structured, challenging and safe. His understanding of athletic performance on top of rehab science is what sets him apart. I came back stronger than before my injury.",
+  },
+  {
+    name: "Anita K.",
+    descriptor: "Type 2 Diabetes Management, Hong Kong",
+    quote: "My physician recommended exercise therapy to help manage my blood glucose levels. I was nervous about training online but Walter's approach was so professional and reassuring. My HbA1c has improved significantly and I feel more energetic than I have in years. I do all my sessions remotely via Google Meets.",
+  },
+  {
+    name: "David L.",
+    descriptor: "Chronic Lower Back Pain, Remote Client, Dubai",
+    quote: "I have worked with several biokineticists over the years but Walter is on a different level. The depth of his initial assessment alone told me I was in good hands. He identified the root cause of my recurring back pain within the first session and built a program around fixing it properly — not just managing symptoms.",
+  },
+  {
+    name: "Michelle S.",
+    descriptor: "Post-Knee Replacement, Bloubergstrand",
+    quote: "At 61 I was not sure what to expect from biokinetics after my knee replacement. Walter was patient, knowledgeable and incredibly encouraging throughout the entire process. He set realistic milestones and celebrated every small win with me. I am now walking pain-free and back to my morning beach walks.",
+  },
 ];
-
-const avatarMap: Record<string, string> = {
-  "Sarah Mitchell": "https://images.pexels.com/photos/5398927/pexels-photo-5398927.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "James Nkosi": "https://images.pexels.com/photos/7328128/pexels-photo-7328128.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Priya Naidoo": "https://images.pexels.com/photos/30004320/pexels-photo-30004320.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Michael van der Berg": "https://images.pexels.com/photos/614410/pexels-photo-614410.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Lerato Dlamini": "https://images.pexels.com/photos/28845478/pexels-photo-28845478.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Thomas Erasmus": "https://images.pexels.com/photos/927022/pexels-photo-927022.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Aisha Patel": "https://images.pexels.com/photos/8872492/pexels-photo-8872492.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Brendan Fourie": "https://images.pexels.com/photos/1040880/pexels-photo-1040880.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Nomvula Khumalo": "https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Dylan Hartley": "https://images.pexels.com/photos/12193916/pexels-photo-12193916.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Fatima Essop": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Gareth Swanepoel": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Zanele Mokoena": "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Craig Pretorius": "https://images.pexels.com/photos/1462980/pexels-photo-1462980.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Nomsa Dube": "https://images.pexels.com/photos/1065080/pexels-photo-1065080.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Ryan Pillay": "https://images.pexels.com/photos/1024960/pexels-photo-1024960.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "Liesl Botha": "https://images.pexels.com/photos/3831188/pexels-photo-3831188.jpeg?auto=compress&cs=tinysrgb&w=160",
-  "David Mokoena": "https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=160",
-};
 
 const TestimonialsCarousel = () => {
   const [index, setIndex] = useState(0);
@@ -68,7 +73,7 @@ const TestimonialsCarousel = () => {
   const current = testimonials[index];
 
   return (
-    <section className="container-x py-20 md:py-24">
+    <section className="container-x py-16 md:py-20">
       <div className="text-center max-w-lg mx-auto mb-10">
         <span className="pill border-forest/15 bg-mint-light/30 text-forest mb-5 inline-block">
           Client Stories
@@ -89,21 +94,16 @@ const TestimonialsCarousel = () => {
             className="animate-fade-in"
             style={{ animationDuration: "0.5s" }}
           >
-            <img
-              src={avatarMap[current.name]}
-              alt={current.name}
-              loading="lazy"
-              className="h-16 w-16 md:h-20 md:w-20 rounded-full mx-auto object-cover ring-2 ring-mint-light/50"
-            />
-            <div className="mt-4 flex items-center justify-center gap-0.5 text-gold">
+            <div className="mt-2 flex items-center justify-center gap-0.5 text-gold">
               {Array.from({ length: 5 }).map((_, i) => (
-                <Star key={i} className="h-3.5 w-3.5 fill-current" />
+                <Star key={i} className="h-4 w-4 fill-current" />
               ))}
             </div>
-            <p className="mt-5 text-[15px] text-foreground/75 leading-relaxed italic max-w-xl mx-auto">
+            <p className="mt-6 text-[15px] text-foreground/75 leading-relaxed italic max-w-xl mx-auto">
               "{current.quote}"
             </p>
             <p className="mt-5 font-serif text-base text-forest">{current.name}</p>
+            <p className="text-xs text-muted-foreground mt-1">{current.descriptor}</p>
           </div>
 
           <button

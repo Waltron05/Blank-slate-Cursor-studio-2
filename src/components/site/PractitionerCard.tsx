@@ -4,21 +4,22 @@ import Reveal from "./Reveal";
 import practitionerImg from "@/assets/team-1.jpg";
 
 const credentials = [
-  "BA Honours in Biokinetics — Orthopaedic Rehabilitation",
-  "BA Human Movement Science",
-  "Registered with HPCSA",
-  "BASA Member",
-  "Experience in rehabilitation, posture restoration & chronic disease management",
-  "13+ years in movement, fitness & performance coaching",
+  "BA Honours in Biokinetics: Orthopaedic Rehabilitation — UWC University (2021)",
+  "BA in Human Movement Science — NMMU University (2012)",
+  "Registered with the Health Professions Council of South Africa (HPCSA)",
+  "Member of the Biokinetics Association of South Africa (BASA)",
+  "13+ years in movement, fitness and performance coaching",
+  "4 years specialising in biokinetics and rehabilitation",
+  "Advanced Posture Restoration Certified",
+  "First Aid and CPR Certified",
 ];
 
 const PractitionerCard = () => {
   return (
-    <section className="container-x py-24 md:py-32">
-      <div className="flex items-end justify-between mb-12 md:mb-16 flex-wrap gap-4">
+    <section className="container-x py-20 md:py-24">
+      <div className="flex items-end justify-between mb-10 md:mb-14 flex-wrap gap-4">
         <h2 className="text-3xl md:text-[2.75rem] lg:text-5xl font-serif leading-[1.15]">
-          <span className="text-foreground/35">Meet your</span>{" "}
-          <span className="italic">biokineticist</span>
+          Meet Walter Garner — <span className="italic">Biokineticist & Movement Specialist</span>
         </h2>
       </div>
 
@@ -27,7 +28,7 @@ const PractitionerCard = () => {
           <div className="relative aspect-[4/5] md:aspect-auto rounded-xl overflow-hidden bg-cream-dark">
             <img
               src={practitionerImg}
-              alt="Senior Biokineticist at BioPlex"
+              alt="Walter Garner — Biokineticist at BioPlex"
               loading="lazy"
               className="absolute inset-0 h-full w-full object-cover"
             />
@@ -36,11 +37,18 @@ const PractitionerCard = () => {
           <div className="bg-forest text-cream rounded-xl p-8 md:p-10 flex flex-col justify-center">
             <p className="text-[11px] uppercase tracking-[0.15em] text-cream/50 mb-3">Private biokinetics studio</p>
             <h3 className="font-serif text-2xl md:text-4xl mb-1.5">Walter Garner</h3>
-            <p className="italic text-cream/70 text-sm mb-6">Senior Biokineticist</p>
+            <p className="italic text-cream/70 text-sm mb-6">Biokineticist & Movement Specialist</p>
 
-            <p className="text-cream/65 leading-relaxed mb-8 max-w-md text-[15px]">
-              Providing personalised movement rehabilitation, strength development and exercise-based
-              recovery within a premium private biokinetics studio environment.
+            <p className="text-cream/80 leading-relaxed mb-5 text-[15px]">
+              Walter didn't arrive at biokinetics by accident. Growing up with a deep passion for sport and the human body, he spent over a decade working as a sport scientist, personal trainer and Pilates instructor before completing his BA Honours in Biokinetics with a specialisation in Orthopaedic Rehabilitation at UWC. That 13-year foundation in movement, performance and coaching gave him something most clinicians don't have — a real understanding of what it feels like to train hard, get injured, and need to come back stronger.
+            </p>
+
+            <p className="text-cream/80 leading-relaxed mb-5 text-[15px]">
+              What drives Walter is simple: he believes that intelligent, evidence-based movement is one of the most powerful medicines available. He has personally guided rehabilitation programs for over 160 patients, achieving measurable improvements in mobility and strength — and a 90% patient satisfaction rate. Whether he is working with someone recovering from ACL surgery, managing a chronic condition like diabetes or cardiovascular disease, or helping an athlete return to peak performance, Walter brings the same level of care, precision and commitment to every session.
+            </p>
+
+            <p className="text-cream/80 leading-relaxed mb-8 text-[15px]">
+              Walter has a particular passion for working with people who feel let down by generic gym programs or who have been told to 'just rest' after an injury. He works closely with physicians, physiotherapists and other healthcare professionals to make sure every client receives comprehensive, connected care — not an isolated session. His clients range from desk-bound professionals dealing with chronic back pain, to competitive athletes, to patients managing long-term conditions through exercise as medicine.
             </p>
 
             <ul className="space-y-2.5 mb-8">

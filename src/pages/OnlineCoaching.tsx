@@ -44,6 +44,29 @@ const setupItems = [
   { icon: Laptop, label: "Google Meet link (sent before your session)" },
 ];
 
+const onlineSteps = [
+  {
+    step: 1,
+    title: "Book your session online",
+    description: "Choose Online Coaching from the booking page, pick a date and time that suits your timezone, and confirm your session. You will receive a Google Meet link by email within 24 hours.",
+  },
+  {
+    step: 2,
+    title: "Complete your movement assessment",
+    description: "Your first session begins with a thorough movement and health assessment conducted via video. Walter will guide you through a series of movements on screen to assess your posture, mobility, strength and any areas of concern — no equipment required.",
+  },
+  {
+    step: 3,
+    title: "Receive your personalised program",
+    description: "Within 48 hours of your assessment you will receive a fully written, individualised exercise program designed specifically for your goals, equipment availability and schedule — with clear video demonstrations for every exercise.",
+  },
+  {
+    step: 4,
+    title: "Ongoing check-ins and progression",
+    description: "Regular follow-up sessions via Google Meets keep your program progressing. Walter monitors your technique, adjusts your program as you improve, and provides continuous support between sessions.",
+  },
+];
+
 const OnlineCoaching = () => (
   <SiteLayout>
     <PageHero
@@ -175,18 +198,51 @@ const OnlineCoaching = () => (
       </aside>
     </section>
 
-    {/* How Online Sessions Work */}
+    {/* How Online Sessions Work — Detailed Step-by-Step */}
     <section className="container-x py-20 md:py-24">
-      <div className="max-w-2xl mb-10">
+      <div className="max-w-3xl mb-12">
         <h2 className="text-3xl md:text-[2.75rem] font-serif leading-[1.15] mb-4">
           How online <span className="italic">sessions</span> work
         </h2>
         <p className="text-muted-foreground text-[15px] leading-relaxed">
-          Joining an online coaching session is simple. All you need is a device with a camera,
-          a stable internet connection, and enough space to move. Here's a quick look at what to expect.
+          Professional biokinetic care — wherever you are in the world.
         </p>
       </div>
 
+      <div className="grid md:grid-cols-2 gap-8">
+        {onlineSteps.map((s) => (
+          <Reveal key={s.step} delay={s.step * 80}>
+            <div className="bg-card border border-border/40 rounded-xl p-6 md:p-8 h-full">
+              <div className="flex items-center gap-4 mb-4">
+                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-forest text-cream text-lg font-serif font-bold shrink-0">
+                  {s.step}
+                </span>
+                <h3 className="font-serif text-xl md:text-2xl">{s.title}</h3>
+              </div>
+              <p className="text-foreground/75 leading-relaxed text-[15px]">
+                {s.description}
+              </p>
+            </div>
+          </Reveal>
+        ))}
+      </div>
+
+      <p className="mt-10 text-foreground/50 italic text-sm max-w-2xl leading-relaxed">
+        Sessions are conducted via Google Meet — no special software required. All you need is a smartphone, tablet or laptop and enough space to move. Walter works with clients across South Africa, the UK, Singapore, Hong Kong, and beyond.
+      </p>
+
+      <div className="mt-8">
+        <Link
+          to="/book"
+          className="btn-pill bg-forest text-cream hover:bg-forest-deep text-[13px] font-semibold"
+        >
+          Book an Online Session
+        </Link>
+      </div>
+    </section>
+
+    {/* What You'll Need */}
+    <section className="container-x py-16 md:py-20">
       <div className="grid md:grid-cols-2 gap-8 items-center">
         <div className="relative rounded-2xl overflow-hidden aspect-video bg-forest">
           <video

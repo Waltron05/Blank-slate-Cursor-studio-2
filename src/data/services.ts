@@ -192,6 +192,34 @@ export const services: Service[] = [
       "Desk worker easing chronic neck and shoulder tension",
     ],
   },
+  {
+    slug: "chronic-disease-rehabilitation",
+    title: "Chronic Disease & Cardiac Rehabilitation",
+    shortDescription:
+      "Evidence-based exercise therapy for heart conditions, diabetes, hypertension, and other chronic diseases — designed to help you live better, move more, and manage your condition with confidence.",
+    image: "https://images.pexels.com/photos/20860590/pexels-photo-20860590.jpeg?auto=compress&cs=tinysrgb&w=800",
+    longDescription: [
+      "Exercise is one of the most powerful tools available for managing chronic disease — and biokinetics is the science of applying it safely, precisely and effectively. Walter works with patients referred by cardiologists, physicians and specialists to design structured exercise programs that complement medical treatment and improve long-term health outcomes.",
+      "Whether you are recovering from a cardiac event, managing Type 2 diabetes, living with hypertension, or dealing with osteoarthritis, your program is built around your specific condition, your current fitness level and your personal goals. Nothing is generic — every session is purposeful.",
+      "Progress is monitored closely, programs are adjusted as you improve, and Walter communicates directly with your referring healthcare team to ensure your exercise rehabilitation is fully aligned with your medical management.",
+    ],
+    forWho:
+      "Patients with cardiovascular disease, heart attack recovery or post-cardiac surgery rehabilitation, Type 2 diabetes and metabolic syndrome, hypertension and obesity, osteoarthritis and joint degeneration, chronic obstructive pulmonary disease (COPD), and anyone whose doctor has recommended supervised exercise therapy.",
+    benefits: [
+      "Safe, medically supervised exercise prescription",
+      "Improved cardiovascular function and endurance",
+      "Better blood glucose and blood pressure control",
+      "Reduced reliance on medication over time",
+      "Improved quality of life and daily function",
+      "Coordinated care with your existing medical team",
+    ],
+    scenarios: [
+      "Cardiac patient referred post-bypass surgery for supervised exercise rehabilitation",
+      "Diabetic patient using exercise to improve insulin sensitivity and blood glucose control",
+      "Hypertensive patient reducing medication dependency through structured movement therapy",
+      "Osteoarthritis patient building joint strength and mobility to delay surgical intervention",
+    ],
+  },
 ];
 
 export const getServiceBySlug = (slug: string) =>

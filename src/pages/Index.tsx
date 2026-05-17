@@ -45,6 +45,7 @@ const services = [
   { title: "Online Coaching", description: "Personalised online programmes with ongoing guidance, video check-ins and progress tracking.", cta: "Learn more", href: "/services/online-coaching" },
   { title: "Posture & Movement Correction", description: "Focused sessions to improve alignment, restore movement quality and reduce daily discomfort.", cta: "Learn more", href: "/services/posture-movement" },
   { title: "Sports Massage Therapy", description: "Hands-on treatment to release tension, support recovery and keep you moving freely between sessions.", cta: "Learn more", href: "/services/sports-massage" },
+  { title: "Chronic Disease & Cardiac Rehabilitation", description: "Evidence-based exercise therapy for heart conditions, diabetes, hypertension and chronic disease management.", cta: "Learn more", href: "/services/chronic-disease-rehabilitation" },
 ];
 
 const Home = () => {
@@ -74,14 +75,14 @@ const Home = () => {
                 Biokineticist-led care
               </span>
               <h1
-                className="text-cream font-serif text-5xl md:text-7xl lg:text-[5.5rem] leading-[1.05] animate-fade-up"
+                className="text-cream font-serif text-6xl md:text-8xl lg:text-[5.625rem] leading-[1.05] animate-fade-up"
                 style={{ animationDelay: "0.25s" }}
               >
                 <span className="block">Movement</span>
                 <span className="block italic font-light">is medicine.</span>
               </h1>
               <p
-                className="mt-8 text-cream/75 text-[15px] md:text-base leading-relaxed animate-fade-up max-w-lg mx-auto"
+                className="mt-8 text-cream/85 text-lg md:text-xl font-medium leading-relaxed animate-fade-up max-w-xl mx-auto"
                 style={{ animationDelay: "0.55s" }}
               >
                 Evidence-based assessment, rehabilitation and performance care — built around how your body actually moves.
