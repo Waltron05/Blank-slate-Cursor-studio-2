@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Award, Stethoscope } from "lucide-react";
 import Reveal from "./Reveal";
-import practitionerImg from "@/assets/team-1.jpg";
+import walterImg from "@/assets/Screenshot_(435)1_(2).png";
 
 const credentials = [
   "BA Honours in Biokinetics: Orthopaedic Rehabilitation",
@@ -9,7 +9,7 @@ const credentials = [
   "Registered with the Health Professions Council of South Africa (HPCSA)",
   "Member of the Biokinetics Association of South Africa (BASA)",
   "13+ years in movement, fitness and performance coaching",
-  "4 years specialising in biokinetics and rehabilitation",
+  "Specializing in clinical exercise movement and orthopedic rehabilitation",
   "Advanced Posture Restoration Certified",
   "First Aid and CPR Certified",
 ];
@@ -27,7 +27,7 @@ const PractitionerCard = () => {
         <div className="grid md:grid-cols-2 gap-6 md:gap-10 items-stretch">
           <div className="relative aspect-[4/5] md:aspect-auto rounded-xl overflow-hidden bg-cream-dark">
             <img
-              src={practitionerImg}
+              src={walterImg}
               alt="Walter Garner — Biokineticist at BioPlex"
               loading="lazy"
               className="absolute inset-0 h-full w-full object-cover"
